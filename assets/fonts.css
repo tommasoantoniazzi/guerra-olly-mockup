@@ -10,3 +10,5 @@
 @font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/CormorantGaramond-normal-400.woff2) format('woff2');}
 @font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/CormorantGaramond-normal-500.woff2) format('woff2');}
 @font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/CormorantGaramond-normal-600.woff2) format('woff2');}
+
+.sr{display:inline-flex;gap:2px;color:#c8102e;vertical-align:middle}.sr .star{width:1em;height:1em}.sr .star.off{color:#d6d6d6}
