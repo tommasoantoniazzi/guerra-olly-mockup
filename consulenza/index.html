@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Consulenza privata · Guerra Lampadari (demo)</title>
+<link rel="stylesheet" href="../assets/fonts.css">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<div class="ann"><b>Spedizione gratuita sopra €99</b> &nbsp;·&nbsp; Paga in 4 rate senza interessi con HeyLight</div>
+<header class="hd">
+  <img class="logo" src="../assets/img/logo.png" alt="Guerra Lampadari">
+  <nav><a>Interni</a><a>Esterni</a><a>Tipologia</a><a>Best Seller</a><a class="on">Consulenza privata</a><a>Punto Vendita</a></nav>
+  <div class="tools">
+    <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg>
+    <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>
+    <span class="cartb" id="cartb"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.5 12h11L21 7H6"/></svg><i id="cartn">0</i></span>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="txt">
+    <div class="eyebrow">Nuovo · Consulenza privata gratuita</div>
+    <h1>Consulenza privata con il nostro <em>esperto di luce</em></h1>
+    <p class="lead">Raccontaci la stanza, anche con una foto. In due minuti ricevi un piano luce con lampade vere del nostro catalogo, quantità e lumen. Poi, se vuoi, lo rifiniamo insieme in showroom o in videochiamata.</p>
+    <div class="cta-row">
+      <button class="btn" id="cta-start">Inizia la consulenza <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <button class="btn ghost">Prenota in showroom</button>
+    </div>
+    <div class="trust">
+      <div><b><em>50</em></b><span>anni di esperienza<br>nella luce</span></div>
+      <div><b>15.000</b><span>clienti soddisfatti<br>all’anno</span></div>
+      <div><b>4 <em>rate</em></b><span>senza interessi<br>con HeyLight</span></div>
+      <div><b>3/4</b><span>giorni per<br>la consegna</span></div>
+    </div>
+  </div>
+  <div class="stage" id="stage">
+    <div class="m-host" id="m-hero"></div>
+    <div class="floor"></div>
+    <div class="bubble" id="hero-bub">Ciao, sono <b>Lume</b>. Ti aiuto a scegliere la luce giusta per casa tua.</div>
+    <div class="cap"><i></i>Lume, consulente luce di Guerra Lampadari <span class="demo-tag">demo</span></div>
+  </div>
+</section>
+
+<section class="steps"><div class="in">
+  <div class="s"><span class="n">1</span><div><h3>Racconta la stanza</h3><p>Misure, altezza del soffitto, stile. Se vuoi, aggiungi una foto.</p></div></div>
+  <div class="s"><span class="n">2</span><div><h3>Rispondi a due domande</h3><p>Lume ti chiede solo quello che serve per calcolare la luce.</p></div></div>
+  <div class="s"><span class="n">3</span><div><h3>Ricevi il piano luce</h3><p>Prodotti del catalogo, quantità, lumen e prezzo totale. Poi showroom o videochiamata.</p></div></div>
+</div></section>
+
+<section class="consult" id="consult">
+  <div class="sec-h"><div><div class="eyebrow">La tua consulenza</div><h2>Parla con <em>Lume</em></h2></div>
+  <p>Lume conosce tutto il catalogo Guerra Lampadari: potenza, lumen, temperatura di colore, IP e disponibilità. Per i progetti più grandi ti passa a un esperto del nostro showroom.</p></div>
+  <div class="app">
+    <aside class="side">
+      <div class="agent-card"><div class="m-host" id="m-agent"></div>
+        <div class="who"><b>Lume</b> <span class="demo-tag">demo</span><small>Consulente luce · Guerra Lampadari</small><div class="status" id="status"><i></i><span>Online</span></div></div>
+      </div>
+      <div class="brief"><h4>Il tuo progetto <span id="brief-n">0 di 7</span></h4>
+        <ul id="brief">
+          <li data-k="stanza"><span>Stanza</span><b>—</b></li>
+          <li data-k="mq"><span>Superficie</span><b>—</b></li>
+          <li data-k="h"><span>Soffitto</span><b>—</b></li>
+          <li data-k="stile"><span>Stile</span><b>—</b></li>
+          <li data-k="luce"><span>Luce</span><b>—</b></li>
+          <li data-k="tavolo"><span>Tavolo</span><b>—</b></li>
+          <li data-k="esterno"><span>Esterno</span><b>—</b></li>
+        </ul>
+      </div>
+    </aside>
+    <div class="chat">
+      <div class="chat-top"><div class="t"><span class="mini" id="mini-top"></span><div><b>Lume</b> · consulenza privata</div></div><div class="r"><span>Risponde in pochi secondi</span></div></div>
+      <div class="thread" id="thread"><div class="thread-in" id="tin"></div></div>
+      <div class="composer">
+        <button class="att" id="att" aria-label="Carica una foto"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="14" rx="2"/><circle cx="12" cy="13" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg></button>
+        <div class="inp" id="inp"><span class="ph">Descrivi la stanza…</span></div>
+        <button class="send" id="send" aria-label="Invia"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l16-8-6 16-2.5-6.5z"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="plan" id="plan">
+  <div class="sec-h"><div><div class="eyebrow">Risultato della consulenza</div><h2>Il tuo <em>piano luce</em></h2></div>
+  <p>Soggiorno moderno di 25 m², soffitto 2,70 m, tavolo da 6 e terrazzo. Tre livelli di luce, tutti a 3000K: tavolo, divano e pareti, più l’esterno.</p></div>
+  <div class="plan-grid">
+    <div class="planbox">
+      <h4>Pianta del soggiorno <span>5 × 5 m · soffitto 2,70 m</span></h4>
+      <svg id="pianta" viewBox="0 0 530 450" font-family="Barlow, sans-serif">
+        <defs>
+          <radialGradient id="lp"><stop offset="0" stop-color="#ffc77a" stop-opacity=".85"/><stop offset=".45" stop-color="#ffcf8f" stop-opacity=".35"/><stop offset="1" stop-color="#ffd9a6" stop-opacity="0"/></radialGradient>
+          <pattern id="dk" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1" opacity=".12"/></pattern>
+          <clipPath id="room"><rect x="20" y="20" width="400" height="400"/></clipPath>
+          <clipPath id="terr"><rect x="423" y="150" width="100" height="270"/></clipPath>
+        </defs>
+        <rect x="20" y="20" width="400" height="400" fill="#fff"/>
+        <rect x="423" y="150" width="100" height="270" fill="url(#dk)"/>
+        <text x="473" y="438" text-anchor="middle" font-size="11" letter-spacing="1.5" fill="#777">TERRAZZO</text>
+        <g clip-path="url(#room)">
+          <circle class="pool p1" cx="315" cy="125" r="125" fill="url(#lp)" opacity="0"/>
+          <circle class="pool p2" cx="44" cy="338" r="105" fill="url(#lp)" opacity="0"/>
+          <circle class="pool p3" cx="85" cy="20" r="70" fill="url(#lp)" opacity="0"/>
+          <circle class="pool p3" cx="225" cy="20" r="70" fill="url(#lp)" opacity="0"/>
+        </g>
+        <g clip-path="url(#terr)">
+          <circle class="pool p4" cx="423" cy="215" r="62" fill="url(#lp)" opacity="0"/>
+          <circle class="pool p4" cx="423" cy="345" r="62" fill="url(#lp)" opacity="0"/>
+        </g>
+        <g fill="none" stroke="#111" stroke-width="1.4" opacity=".75">
+          <rect x="62" y="352" width="190" height="50" rx="8"/><rect x="62" y="352" width="190" height="14" rx="6"/>
+          <rect x="112" y="282" width="92" height="40" rx="3"/>
+          <rect x="262" y="92" width="112" height="70" rx="3"/>
+          <rect x="270" y="72" width="22" height="14" rx="3"/><rect x="306" y="72" width="22" height="14" rx="3"/><rect x="342" y="72" width="22" height="14" rx="3"/>
+          <rect x="270" y="168" width="22" height="14" rx="3"/><rect x="306" y="168" width="22" height="14" rx="3"/><rect x="342" y="168" width="22" height="14" rx="3"/>
+          <rect x="98" y="25" width="114" height="8" rx="1"/>
+        </g>
+        <g font-size="11" fill="#666" letter-spacing=".5">
+          <text x="157" y="392" text-anchor="middle">Divano</text><text x="157" y="48" text-anchor="middle">TV</text><text x="318" y="131" text-anchor="middle">Tavolo 6 posti</text>
+        </g>
+        <rect x="20" y="20" width="400" height="400" fill="none" stroke="#111" stroke-width="5"/>
+        <rect x="414" y="232" width="12" height="96" fill="#fff"/>
+        <path d="M420 232v96M416 232v96" stroke="#111" stroke-width="1.2"/>
+        <text x="408" y="284" font-size="10.5" fill="#666" text-anchor="end" letter-spacing=".5">Portafinestra</text>
+        <g font-size="12" font-weight="600" fill="#111"><path d="M20 438h170M250 438h170" stroke="#c8102e" stroke-width="1.2"/><path d="M20 433v10M420 433v10" stroke="#c8102e"/><text x="220" y="442" text-anchor="middle" fill="#c8102e" font-size="12">5 m</text></g>
+        <g class="mk" font-size="13" font-weight="700" text-anchor="middle">
+          <g class="m1" opacity="0"><circle cx="315" cy="125" r="14" fill="#c8102e"/><text x="315" y="130" fill="#fff">1</text></g>
+          <g class="m2" opacity="0"><circle cx="44" cy="338" r="14" fill="#c8102e"/><text x="44" y="343" fill="#fff">2</text></g>
+          <g class="m3" opacity="0"><circle cx="85" cy="36" r="12" fill="#c8102e"/><text x="85" y="40.5" fill="#fff" font-size="12">3</text><circle cx="225" cy="36" r="12" fill="#c8102e"/><text x="225" y="40.5" fill="#fff" font-size="12">3</text></g>
+          <g class="m4" opacity="0"><circle cx="440" cy="215" r="12" fill="#c8102e"/><text x="440" y="219.5" fill="#fff" font-size="12">4</text><circle cx="440" cy="345" r="12" fill="#c8102e"/><text x="440" y="349.5" fill="#fff" font-size="12">4</text></g>
+        </g>
+      </svg>
+      <div class="stats">
+        <div><b>7.990 lm</b><span>in soggiorno a piena potenza</span></div>
+        <div><b>3000K</b><span>luce calda su tutte le lampade</span></div>
+        <div><b>≈ 2.500 lm</b><span>la sera, con i dimmer di Island e Nora</span></div>
+      </div>
+      <p class="note">Stima indicativa. Per un soggiorno si usano di solito 100–150 lumen al m² (2.500–3.750 lm per 25 m²): il piano ha margine per le cene e si abbassa col dimmer. Sul terrazzo: 2.160 lm. Pianta schematica ricostruita dalla foto <span class="demo-tag">demo</span></p>
+    </div>
+    <div>
+      <div class="prods" id="prods"></div>
+      <div class="totbar">
+        <div class="tt"><span>Totale piano luce</span><b>€565,00<s>€677,00</s></b></div>
+        <ul><li>6 lampade, 4 modelli · risparmi €112</li><li>4 rate da €141,25 con HeyLight</li><li>Spedizione gratuita · consegna 3/4 giorni</li></ul>
+        <button class="btn" id="addall"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.5 12h11L21 7H6"/></svg><span>Aggiungi tutto al carrello</span></button>
+      </div>
+      <div class="next">
+        <button class="btn dark" id="book-btn"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6 7-11a7 7 0 10-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Prenota consulenza in showroom</button>
+        <button class="btn ghost"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3z"/></svg>Videochiamata con un esperto</button>
+      </div>
+      <div class="book" id="book"><div class="bi">
+        <h4>Showroom di Gaggio di Marcon</h4>
+        <p>Via E. Mattei, 22 · 30020 Gaggio di Marcon (VE) · a 10 minuti dall’aeroporto di Venezia. Il tuo piano luce ti aspetta già in negozio. <span class="demo-tag">demo</span></p>
+        <div class="slots" id="slots">
+          <button class="slot"><b>Mar 9 dic</b>15:30</button><button class="slot"><b>Mer 10 dic</b>9:30</button><button class="slot"><b>Gio 11 dic</b>17:30</button><button class="slot" id="slot-sab"><b>Sab 13 dic</b>10:00</button><button class="slot"><b>Sab 13 dic</b>11:30</button>
+        </div>
+        <div class="confirm"><button class="btn" id="confirm">Conferma appuntamento</button><span class="ok-msg" id="okmsg">✓ Richiesta inviata: ti scriviamo per confermare (demo)</span></div>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<section class="why"><div class="in">
+  <div class="c big"><h3>Un <em>esperto vero</em> dietro ogni consiglio</h3><p>Lume prepara il piano, il nostro team lo controlla. Per progetti lunghi o punti luce da progettare: appuntamento dal lunedì al venerdì o il sabato mattina, scrivendo a info@guerralampadari.it.</p></div>
+  <div class="c"><b class="k"><em>50</em> anni</b><p>di esperienza nella luce</p></div>
+  <div class="c"><b class="k">15.000</b><p>clienti soddisfatti all’anno</p></div>
+  <div class="c"><b class="k">Ingresso <em>libero</em></b><p>Mar–Sab 8:30–12:30, 15:30–19:30 · Lun 15:30–19:30</p></div>
+</div></section>
+<footer class="ft"><span>Guerra Lampadari · Via E. Mattei, 22 · Gaggio di Marcon (VE)</span><span>Pagina dimostrativa, non collegata al negozio. Prodotti, prezzi e dati tecnici dal sito guerralampadari.it (7 dic 2026).</span></footer>
+
+<div class="dock" id="dock"><div class="bub" id="dock-bub">Il piano è pronto. Vuoi vederlo dal vivo?</div><div class="ball" id="m-dock"></div></div>
+<div class="toast" id="toast"><div class="tk"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><div><b>Aggiunti al carrello</b><span>6 lampade · €565,00 · spedizione gratuita</span></div></div>
+<div class="endcard" id="end"><div class="m-host" id="m-end"></div><img src="../assets/img/logo.png" alt="Guerra Lampadari"><h2>Consulenza privata con <em>Lume</em></h2><p>Demo di una nuova sezione di guerralampadari.it · prodotti e prezzi reali</p></div>
+<div id="cur"><svg viewBox="0 0 24 24"><path d="M4 2l15 10.5-6.6 1.3 3.9 7.2-2.6 1.4-3.9-7.2L5 20z" fill="#111" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/></svg><span class="dot"></span><span class="rip"></span></div>
+<div class="mock">MOCKUP · DEMO</div>
+<script src="mascot.js"></script>
+<script src="app.js"></script>
+</body></html>

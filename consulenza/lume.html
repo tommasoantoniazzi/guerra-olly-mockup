@@ -1,0 +1,36 @@
+<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Lume vs marchio · demo</title><link rel="stylesheet" href="../assets/fonts.css"><style>
+body{margin:0;background:#fff;font-family:Barlow,sans-serif;max-width:1800px}
+.row{display:flex;flex-wrap:wrap;gap:28px;padding:30px 40px 10px;align-items:flex-end}
+.cell{text-align:center;font-size:17px;color:#444}
+.cell .bx{width:300px;height:380px;display:flex;align-items:center;justify-content:center;background:#faf8f5;border:1px solid #e6e4e1;margin-bottom:10px;position:relative;overflow:hidden}
+.cell .bx svg{width:300px;height:380px}
+h1{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:44px;margin:30px 40px 0}h1 em{color:#c8102e}
+p{margin:6px 40px;color:#666;font-size:16px}
+</style></head><body>
+<h1>Lume: sagoma identica al <em>marchio</em> Guerra Lampadari</h1>
+<p>Sinistra: marchio ufficiale (file 13.-Icona-logo-Guerra-Selection dal sito). Centro: sovrapposizione (bianco = coincide, 98,3% IoU; i bordi sottili sono antialiasing). Poi gli stati animati.</p>
+<div class="row">
+ <div class="cell"><div class="bx"><img src="img/marchio-guerra.jpg" style="width:300px"></div>Marchio ufficiale</div>
+ <div class="cell"><div class="bx"><img src="img/sovrapposizione.png" style="width:300px"></div>Sovrapposizione</div>
+ <div class="cell"><div class="bx" id="a0"></div>Lume a riposo</div>
+ <div class="cell"><div class="bx" id="a1"></div>In ascolto (si inclina)</div>
+ <div class="cell"><div class="bx" id="a2"></div>Pensa (3 puntini, luce che respira)</div>
+</div>
+<div class="row" style="padding-top:0">
+ <div class="cell"><div class="bx" id="a3"></div>Risponde (felice, rimbalzo)</div>
+ <div class="cell"><div class="bx" id="a4"></div>Guarda di lato (sfera 3D)</div>
+ <div class="cell"><div class="bx" id="a5"></div>Gira su se stesso</div>
+ <div class="cell"><div class="bx" id="a6"></div>Parla (luce accesa)</div>
+ <div class="cell"><div class="bx" id="a7"></div>Ammicca</div>
+</div>
+<script src="mascot.js"></script>
+<script>
+const M=[];for(let i=0;i<8;i++){M.push(makeMascot(document.getElementById('a'+i),{ceil:-300,seed:3+i}));}
+const [r,l,t,h,s,sp,sk,b]=M;
+M.forEach(m=>{m.nextLook=1e9;m.idleSpinAt=1e9;m.lookYaw=0;m.lookPitch=0;m.nextBlink=1e9});
+l.setState('listen'); l.gaze(()=>({x:2000,y:900}));
+t.setState('think'); s.gaze(()=>({x:-1500,y:200})); sk.setState('speak');
+if(!location.search.includes('live')){
+__step(2500); h.setState('happy'); sp.poke('spin'); __step(250); b.blinkT=0; __step(80);
+}
+</script></body></html>
