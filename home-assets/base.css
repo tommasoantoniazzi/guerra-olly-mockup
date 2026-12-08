@@ -51,7 +51,7 @@ a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;backgroun
 #qa h3{font:500 28px/1.1 var(--disp);margin:6px 0 8px;padding-right:30px}
 #qa .rt{font-size:13px;color:#666}
 #qa .pr{margin:16px 0 14px;display:flex;gap:10px;align-items:baseline}#qa .pr b{font-size:28px;font-weight:500}#qa .pr s{color:#999}
-#qa .opts{display:grid;gap:6px;margin-bottom:18px}
+#qa .opts{display:grid;gap:6px;margin-bottom:18px;max-height:290px;overflow:auto;padding:2px}
 #qa .opts button{display:grid;grid-template-columns:1fr auto auto;gap:10px;align-items:baseline;text-align:left;border:1px solid #e3e3e3;padding:10px 14px;font-size:14px;transition:.2s}
 #qa .opts button s{color:#aaa;font-size:12px}#qa .opts button.on{border-color:#111;box-shadow:inset 0 0 0 1px #111}
 #qa .add{background:var(--red);color:#fff;padding:16px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:13.5px;margin-top:auto;transition:.3s}#qa .add.ok{background:#111}
@@ -71,3 +71,4 @@ body.menu-open .mm{transform:none}
 [data-cursor].on img{opacity:1;transform:none}
 @media(hover:none){[data-cursor]{display:none}}
 body.menu-open .hd{z-index:75!important;transform:none!important}
+@media(max-width:700px){#qa .opts{max-height:30vh}#qa h3{font-size:24px}#qa .pr{margin:10px 0}}
