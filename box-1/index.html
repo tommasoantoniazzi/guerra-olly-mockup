@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow">
+<title>Applique Box – Bianco · Variante 1 “Galleria editoriale” · MOCKUP</title>
+<link rel="stylesheet" href="../box-assets/fonts.css"><link rel="stylesheet" href="../box-assets/box.css">
+<style>
+:root{--bg:#fff;--fg:#111;--mut:#666;--line:#e6e2dc;--paper:#f6f3ef;--disp:'Instrument Serif',Georgia,serif}
+.disp{font-family:var(--disp);font-weight:400;letter-spacing:-.01em;line-height:.95}
+em{font-family:var(--disp);font-style:italic;font-weight:400}
+.wrap{max-width:1560px;margin:0 auto;padding:0 48px}
+.k{font-size:13px;letter-spacing:.22em;text-transform:uppercase;font-weight:500;color:var(--mut)}
+.k b{color:var(--red);font-weight:600}
+/* top */
+.ann{background:#111;color:#fff;font-size:14px;text-align:center;padding:11px 16px;letter-spacing:.02em}
+.ann span{opacity:.55;margin:0 12px}
+.hd{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hd .wrap{display:flex;align-items:center;height:78px;gap:40px}
+.hd .logo img{height:28px}
+.nav{display:flex;gap:30px;font-size:16px;font-weight:500;margin:0 auto}
+.nav a{position:relative}.nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:1px;background:currentColor;transform:scaleX(0);transition:transform .3s}.nav a:hover::after{transform:none}
+.tools{display:flex;gap:4px}
+.crumbs{font-size:14px;color:var(--mut);padding:22px 0 20px}.crumbs em{color:var(--fg);font-size:17px}
+/* pdp */
+.pdp{display:grid;grid-template-columns:minmax(0,1fr) 470px;gap:72px;align-items:start;padding-bottom:120px}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.gal figure{margin:0}
+.gal .ph{background:var(--paper);overflow:hidden;aspect-ratio:4/5;position:relative}
+.gal .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.gal figure:hover .ph img{transform:scale(1.035)}
+.gal .wide{grid-column:span 2}.gal .wide .ph{aspect-ratio:16/11}
+.gal figcaption{font-size:15px;padding:12px 2px 6px;color:#333}.gal figcaption em{font-size:19px;color:var(--fg)}
+.chip{position:absolute;left:16px;bottom:16px;background:rgba(255,255,255,.78);backdrop-filter:blur(12px) saturate(1.3);padding:10px 14px;font-size:14px;line-height:1.3;display:flex;gap:18px}
+.chip b{display:block;font-weight:600;font-size:15px}
+.gal .dwgtile{background:var(--paper);display:grid;place-items:center;padding:26px}
+.dwgtile .dwg{width:100%}
+/* buy */
+.buy{position:sticky;top:104px}
+.buy h1{font-size:92px;margin:14px 0 6px}
+.buy h1 small{display:block;font-family:var(--sans);font-size:17px;letter-spacing:.2em;text-transform:uppercase;font-weight:500;color:var(--mut);margin-top:12px}
+.rate{display:inline-flex;align-items:center;gap:10px;font-size:15px;color:var(--mut);margin-top:6px}.rate .stars{color:var(--red);display:inline-flex;gap:2px;font-size:15px}.rate b{color:var(--fg)}
+.lead{font-size:19px;line-height:1.5;margin:22px 0 4px;color:#222}
+.adv{width:100%;border-collapse:collapse;margin:20px 0 6px}
+.adv th,.adv td{text-align:left;padding:11px 0;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top}
+.adv th{font-weight:400;color:var(--mut);width:38%}
+.price{display:flex;align-items:baseline;gap:14px;margin:22px 0 2px}
+.price b{font-family:var(--disp);font-size:54px;font-weight:400;line-height:1}
+.price s{color:var(--mut);font-size:19px}
+.badge{background:var(--red);color:#fff;font-size:13px;font-weight:600;padding:4px 10px;border-radius:99px;letter-spacing:.04em}
+.rates{font-size:15px;color:var(--mut)}
+.lbl{display:flex;justify-content:space-between;font-size:14px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;margin:24px 0 10px}.lbl span{letter-spacing:0;text-transform:none;font-weight:400;color:var(--mut);font-size:15px}
+.sizes button{border-color:#d9d4cd;border-radius:2px}
+.cols{display:flex;gap:10px;flex-wrap:wrap}
+.cols a{display:flex;align-items:center;gap:10px;border:1px solid #d9d4cd;padding:6px 14px 6px 6px;min-height:52px;font-size:15px;border-radius:99px;transition:border-color .2s}
+.cols a img{width:38px;height:38px;border-radius:50%;object-fit:cover}
+.cols a.is-on{border-color:#111;box-shadow:inset 0 0 0 1px #111}
+.buyrow{display:flex;gap:10px;margin-top:24px}
+.buyrow .qty{border-color:#d9d4cd}
+.trust{display:grid;grid-template-columns:1fr 1fr;gap:12px 18px;margin-top:22px;font-size:14.5px}
+.trust div{display:flex;gap:10px;align-items:center}.trust .ic{color:var(--red);width:21px;height:21px}
+.visit{margin-top:22px;background:var(--paper);padding:18px 20px;display:flex;gap:14px;align-items:flex-start;font-size:15px}
+.visit .ic{color:var(--red);margin-top:2px}.visit b{display:block;font-weight:600}
+/* statement */
+.state{padding:150px 0 130px;position:relative}
+.state .big{font-size:clamp(64px,9.2vw,168px);max-width:13ch}
+.state .big em{color:var(--red)}
+.state .row{display:grid;grid-template-columns:1.1fr 1fr;gap:72px;margin-top:80px;align-items:end}
+.state .im{overflow:hidden;aspect-ratio:4/5}.state .im img{width:100%;height:115%;object-fit:cover}
+.state .im.b{aspect-ratio:3/4;width:78%;justify-self:end}
+.state p.t{font-size:20px;max-width:34ch;margin-top:28px;color:#333}
+/* ba */
+.story{background:#0e0e0e;color:#fff;padding:130px 0}
+.story .g{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:90px;align-items:center}
+.story [data-ba]{aspect-ratio:4/5;max-height:860px}
+.story h2{font-size:clamp(56px,6vw,104px)}
+.story h2 em{color:#fff;opacity:.85}
+.story p{font-size:19px;color:#cfcfcf;margin-top:24px;max-width:36ch}
+.story .sw{display:inline-flex;margin-top:34px;border:1px solid #444;border-radius:99px;padding:5px}
+.story .sw button{min-height:46px;padding:0 24px;border-radius:99px;font-size:16px;font-weight:500;transition:.25s}
+.story .sw button.on{background:#fff;color:#111}
+.story .note{font-size:14px;color:#8a8a8a;margin-top:26px}
+.ba-lbl{position:absolute;top:18px;font-size:13px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:#fff;text-shadow:0 1px 10px rgba(0,0,0,.5)}
+.ba-lbl.l{left:20px}.ba-lbl.r{right:20px}
+/* measure */
+.meas{padding:140px 0}
+.meas .head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:56px}
+.meas h2{font-size:clamp(56px,6vw,100px)}
+.meas .tog{display:inline-flex;border:1px solid #111;border-radius:99px;padding:4px}
+.meas .tog button{min-height:46px;padding:0 22px;border-radius:99px;font-size:16px;font-weight:500}
+.meas .tog button.is-on{background:#111;color:#fff;box-shadow:none}
+.meas .canvas{background:var(--paper);padding:60px 60px 40px;position:relative;overflow:hidden}
+.meas .canvas::before{content:"";position:absolute;inset:0;background-image:linear-gradient(#e6e0d8 1px,transparent 1px),linear-gradient(90deg,#e6e0d8 1px,transparent 1px);background-size:32px 32px;opacity:.55}
+.dwg{position:relative;width:100%;overflow:visible}
+.dwg .dk{font:600 12px var(--sans);letter-spacing:.2em;fill:#777}.dwg .dk.sm2{font-size:11px}
+.dwg .dt{font-family:var(--disp);font-size:30px;fill:#111}.dwg .dt.sm{font-size:22px}
+.dz-l{opacity:0;transition:opacity .5s}.dz-s{transition:opacity .5s}
+html[data-size="l"] .dz-l{opacity:1}html[data-size="l"] .dz-s{opacity:0}
+.draw .dl{stroke-dasharray:1400;stroke-dashoffset:1400;transition:stroke-dashoffset 2.2s cubic-bezier(.5,0,.2,1)}
+.draw.in .dl{stroke-dashoffset:0}
+.meas .two{display:grid;grid-template-columns:1fr 1fr;gap:72px;margin-top:56px}
+.spec{width:100%;border-collapse:collapse}.spec th,.spec td{text-align:left;padding:13px 0;border-top:1px solid var(--line);font-size:16px;vertical-align:top}.spec th{font-weight:400;color:var(--mut);width:40%}
+.meas .side p{font-size:19px;color:#333;max-width:40ch}
+.dlink{display:inline-flex;gap:10px;align-items:center;margin-top:26px;font-size:16px;border-bottom:1px solid #111;padding-bottom:3px}
+/* homes */
+.homes{padding:20px 0 140px}
+.homes .head{display:flex;justify-content:space-between;align-items:end;margin-bottom:48px;gap:30px}
+.homes h2{font-size:clamp(56px,6vw,100px)}
+.homes .head p{max-width:38ch;color:#444;font-size:17px}
+.mas{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+.mas figure{margin:0}.mas .ph{overflow:hidden;background:var(--paper)}.mas img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s}
+.mas figure:hover img{transform:scale(1.04)}
+.mas figcaption{font-size:15px;padding-top:10px}.mas figcaption em{font-size:19px}
+.m1{grid-column:1/6}.m1 .ph{aspect-ratio:4/5}
+.m2{grid-column:6/9;margin-top:120px}.m2 .ph{aspect-ratio:3/4}
+.m3{grid-column:9/13}.m3 .ph{aspect-ratio:4/5}
+.m4{grid-column:2/5;margin-top:-60px}.m4 .ph{aspect-ratio:3/4}
+.m5{grid-column:6/12;margin-top:40px}.m5 .ph{aspect-ratio:16/11}
+/* reviews */
+.revs{background:var(--paper);padding:130px 0}
+.revs .g{display:grid;grid-template-columns:400px 1fr;gap:90px}
+.revs .score{font-family:var(--disp);font-size:200px;line-height:.85}
+.revs .score small{font-size:40px;color:var(--mut)}
+.revs .stars{color:var(--red);display:flex;gap:4px;font-size:22px;margin:16px 0 10px}
+.revs .meta{color:var(--mut);font-size:16px}
+.qs{display:grid;grid-template-columns:1fr 1fr;gap:56px 64px}
+.q p{font-family:var(--disp);font-size:31px;line-height:1.18}
+.q p::before{content:"“";color:var(--red)}.q p::after{content:"”";color:var(--red)}
+.q cite{display:block;font-style:normal;font-size:14px;color:var(--mut);margin-top:14px;letter-spacing:.06em}
+/* brand band */
+.brand{background:var(--red);color:#fff;padding:120px 0;overflow:hidden;position:relative}
+.brand .big{font-size:clamp(60px,8vw,150px);max-width:12ch}
+.brand .g{display:grid;grid-template-columns:1.4fr 1fr;gap:80px;align-items:end}
+.brand .facts{display:grid;gap:24px;font-size:17px}
+.brand .facts div{border-top:1px solid rgba(255,255,255,.35);padding-top:16px}
+.brand .facts b{display:block;font-family:var(--disp);font-size:44px;font-weight:400;line-height:1}
+/* related + faq */
+.sec{padding:130px 0}
+.sec h2{font-size:clamp(48px,5vw,84px);margin-bottom:44px}
+.rel{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.rel .ri{aspect-ratio:4/5;overflow:hidden;background:var(--paper)}.rel img{width:100%;height:100%;object-fit:cover;transition:transform 1s}.rel a:hover img{transform:scale(1.04)}
+.rel b{display:block;font-weight:500;margin-top:14px;font-size:16px}.rel span{color:var(--mut)}
+.faq{display:grid;grid-template-columns:1fr 1fr;gap:0 72px}
+.faq details{border-top:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:22px 0;font-size:19px;display:flex;justify-content:space-between;gap:20px;min-height:44px}
+.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";font-family:var(--disp);font-size:30px;line-height:.8;color:var(--red)}
+.faq details[open] summary::after{content:"–"}
+.faq p{padding:0 0 22px;color:#444;font-size:16px;max-width:52ch}
+footer{background:#0e0e0e;color:#bbb;padding:90px 0 40px;font-size:15px}
+footer .mark{font-family:var(--disp);font-size:clamp(70px,11vw,200px);color:#fff;line-height:.9;letter-spacing:-.02em}
+footer .mark em{color:var(--red)}
+footer .cols3{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:60px;border-top:1px solid #2a2a2a;padding-top:30px}
+footer b{color:#fff;display:block;margin-bottom:6px;font-weight:500}
+/* sticky */
+.sticky{background:#fff;border-top:1px solid var(--line)}
+.sticky .wrap{display:flex;align-items:center;gap:20px;padding-top:12px;padding-bottom:12px}
+.sticky img{width:50px;height:50px;object-fit:cover}.sticky .n{flex:1;min-width:0}.sticky .n b{font-family:var(--disp);font-weight:400;font-size:26px;display:block;line-height:1}.sticky .n span{font-size:14px;color:var(--mut)}
+.sticky .p{font-family:var(--disp);font-size:30px}.sticky .add{flex:none;padding:0 30px;min-height:50px}
+@media(max-width:1180px){.pdp{grid-template-columns:minmax(0,1fr) 420px;gap:44px}.buy h1{font-size:76px}}
+@media(max-width:900px){
+ .wrap{padding:0 20px}
+ .ann{margin-top:26px;font-size:13px}.ann .x{display:none}
+ .hd .wrap{height:60px;gap:10px}.nav,.hide-m{display:none}.tools{margin-left:auto}.hd .logo img{height:22px}
+ .crumbs{display:none}
+ .pdp{grid-template-columns:1fr;gap:26px;padding-bottom:70px}
+ .gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;margin:0 -20px;padding:0 20px;scrollbar-width:none}
+ .gal::-webkit-scrollbar{display:none}
+ .gal figure{flex:0 0 86%;scroll-snap-align:center}.gal .wide{flex-basis:86%}.gal .wide .ph{aspect-ratio:4/5}
+ .gal .dwgtile{aspect-ratio:4/5}
+ .buy{position:static}.buy h1{font-size:64px}
+ .adv th{width:42%}
+ .trust{grid-template-columns:1fr 1fr}
+ .state{padding:80px 0}.state .row{grid-template-columns:1fr;gap:30px;margin-top:40px}.state .im.b{width:100%}
+ .story{padding:80px 0}.story .g{grid-template-columns:1fr;gap:34px}
+ .meas{padding:80px 0}.meas .head{flex-direction:column;align-items:flex-start}.meas .canvas{padding:30px 14px 16px}.meas .two{grid-template-columns:1fr;gap:34px}
+ .dwg .dt{font-size:38px}.dwg .dt.sm{font-size:30px}.dwg .dk{font-size:20px}
+ .homes{padding:10px 0 80px}.homes .head{flex-direction:column;align-items:flex-start}
+ .mas{grid-template-columns:1fr 1fr;gap:12px}.mas figure{grid-column:auto!important;margin:0!important}.m5{grid-column:1/3!important}
+ .revs{padding:80px 0}.revs .g{grid-template-columns:1fr;gap:40px}.revs .score{font-size:140px}.qs{grid-template-columns:1fr;gap:36px}.q p{font-size:27px}
+ .brand{padding:80px 0}.brand .g{grid-template-columns:1fr;gap:40px}
+ .sec{padding:80px 0}.rel{grid-template-columns:1fr 1fr;gap:14px}.faq{grid-template-columns:1fr}
+ footer .cols3{grid-template-columns:1fr}
+ .sticky img,.sticky .n span{display:none}.sticky .n b{font-size:22px}.sticky .p{font-size:24px}.sticky .add{padding:0 18px;font-size:14px}
+}
+</style>
+</head>
+<body>
+<div class="mock">MOCKUP · BOX 1 “GALLERIA EDITORIALE” · non in produzione</div>
+<div class="ann">Spedizione gratuita sopra €99<span>·</span>Reso entro 14 giorni<span class="x">·</span><span class="x" style="opacity:1;margin:0">Paga anche a rate</span></div>
+<header class="hd"><div class="wrap"><a class="logo" href="#"><img src="../assets/img/logo.png" alt="Guerra Lampadari"></a><nav class="nav"><a href="#">Interni</a><a href="#">Esterni</a><a href="#">Tipologia</a><a href="#">Accessori</a><a href="#">Arredo</a><a href="#">Best Seller</a><a href="#">Promo</a></nav><div class="tools"><a href="#" aria-label="Cerca" class="cartbtn"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg></a><a href="#" aria-label="Account" class="cartbtn hide-m"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.8"/><path d="M4.5 20.5c1.2-3.9 4-5.8 7.5-5.8s6.3 1.9 7.5 5.8"/></svg></a><button class="cartbtn" data-open-cart aria-label="Carrello"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.3"/><circle cx="18" cy="20" r="1.3"/><path d="M2.5 3.5h2.6l2.4 11.2h11.1l2-8H6.2"/></svg><span data-count>0</span></button></div></div></header>
+<main>
+<div class="wrap">
+<div class="crumbs">Home / Interni / Applique / <em>Box</em></div>
+<div class="pdp">
+  <div class="gal">
+    <figure class="wide"><div class="ph"><img src="../box-assets/img/studio.jpg" alt="Applique Box accesa, piccola e grande" data-cart-img style="object-position:50% 40%">
+      <div class="chip"><span><b>Luce indiretta</b>calda, 3000 K</span><span><b>LED integrato</b>12 W o 24 W</span></div></div>
+      <figcaption><em>Box</em>, due misure: 29,2 e 58 cm</figcaption></figure>
+    <figure><div class="ph"><img src="../box-assets/img/letto.jpg" alt=""></div><figcaption><em>Sopra la testiera</em>, in camera</figcaption></figure>
+    <figure><div class="ph"><img src="../box-assets/img/corridoio.jpg" alt=""></div><figcaption><em>Lungo il corridoio</em></figcaption></figure>
+    <figure class="wide"><div class="ph dwgtile"><svg class="dwg" viewBox="0 0 860 240" role="img" aria-label="Disegno quotato Applique Box: piccola 29,2 × 10 × 4,5 cm, grande 58 × 10 × 4,5 cm" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#c8102e" stroke-width="1.4"/></marker></defs>
+<text x="40" y="40" class="dk">VISTA FRONTALE</text>
+<g class="dz-s">
+<rect class="dl" x="40" y="70" width="292" height="45" fill="none" stroke="currentColor" stroke-width="2"/>
+<line class="dl" x1="46" y1="106" x2="326" y2="106" stroke="currentColor" stroke-width="1" opacity=".55"/>
+<line class="dm" x1="40" y1="150" x2="332" y2="150" stroke="#c8102e" stroke-width="1.5" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<line x1="40" y1="122" x2="40" y2="158" stroke="#c8102e" stroke-width="1" opacity=".6"/><line x1="332" y1="122" x2="332" y2="158" stroke="#c8102e" stroke-width="1" opacity=".6"/>
+<text x="186.0" y="180" text-anchor="middle" class="dt">29,2 cm</text></g><g class="dz-l">
+<rect class="dl" x="40" y="70" width="580" height="45" fill="none" stroke="currentColor" stroke-width="2"/>
+<line class="dl" x1="46" y1="106" x2="614" y2="106" stroke="currentColor" stroke-width="1" opacity=".55"/>
+<line class="dm" x1="40" y1="150" x2="620" y2="150" stroke="#c8102e" stroke-width="1.5" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<line x1="40" y1="122" x2="40" y2="158" stroke="#c8102e" stroke-width="1" opacity=".6"/><line x1="620" y1="122" x2="620" y2="158" stroke="#c8102e" stroke-width="1" opacity=".6"/>
+<text x="330.0" y="180" text-anchor="middle" class="dt">58 cm</text></g>
+<line class="dm" x1="22" y1="70" x2="22" y2="115" stroke="#c8102e" stroke-width="1.5" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="14" y="98" text-anchor="end" class="dt sm">4,5</text>
+<text x="690" y="40" class="dk">FIANCO</text>
+<rect class="dl" x="690" y="70" width="100" height="45" fill="none" stroke="currentColor" stroke-width="2"/>
+<line x1="690" y1="70" x2="690" y2="115" stroke="currentColor" stroke-width="5"/>
+<line class="dm" x1="690" y1="150" x2="790" y2="150" stroke="#c8102e" stroke-width="1.5" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="740" y="180" text-anchor="middle" class="dt">10 cm</text>
+<text x="805" y="98" class="dt sm">4,5</text>
+<text x="690" y="215" class="dk sm2">PARETE ←</text>
+</svg></div><figcaption><em>Le misure</em> · piccola 29,2 × 10 × 4,5 cm · grande 58 × 10 × 4,5 cm</figcaption></figure>
+    <figure><div class="ph"><img src="../box-assets/img/doccia.jpg" alt=""></div><figcaption><em>In bagno</em>, in verticale</figcaption></figure>
+    <figure><div class="ph"><img src="../box-assets/img/quadro.jpg" alt=""></div><figcaption><em>Sopra un quadro</em></figcaption></figure>
+  </div>
+
+  <div class="buy" data-buybox>
+    <div class="k"><b>Best seller</b> · Applique da parete · Interni</div>
+    <h1 class="disp">Applique <em>Box</em><small>Bianco · metallo</small></h1>
+    <a class="rate" href="#recensioni"><span class="stars" role="img" aria-label="4,8 su 5"><svg viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></svg></span><b>4,8</b> · 23 recensioni</a>
+    <p class="lead">Lampada a parete moderna e minimale a luce indiretta. Sorgente led 12/24W che garantisce una luce intensa e diffusa.</p>
+    <table class="adv">
+      <tr><th>Luce</th><td>Indiretta · calda 3000 K</td></tr>
+      <tr><th>Sorgente</th><td>LED integrato <span data-v-w>12 W</span> · <span data-v-lm>1080</span> lumen</td></tr>
+      <tr><th>Misure</th><td><span data-v-len>29,2</span> × 10 × 4,5 cm</td></tr>
+      <tr><th>Uso</th><td>Interni · IP20 · non dimmerabile</td></tr>
+    </table>
+    <div class="price"><b data-v-price>€64,00</b><s data-v-old>€77,00</s><span class="badge" data-v-save>–€13,00</span></div>
+    <div class="rates">IVA inclusa · Paga anche a rate · SKU <span data-v-sku>LAP808</span></div>
+    <div class="lbl">Misura <span data-v-label>Piccola 29 cm</span></div>
+    <div class="sizes" role="group" aria-label="Misura">
+  <button class="is-on" aria-pressed="true" data-size="s" data-label="Piccola 29 cm" data-price="64" data-old="77" data-sku="LAP808" data-w="12 W" data-lm="1080" data-len="29,2"><b>Piccola · 29,2 cm</b><small>12 W · 1080 lm · €64</small></button>
+  <button aria-pressed="false" data-size="l" data-label="Grande 58 cm" data-price="94" data-old="113" data-sku="LAP807" data-w="24 W" data-lm="2160" data-len="58"><b>Grande · 58 cm</b><small>24 W · 2160 lm · €94</small></button>
+</div>
+    <div class="lbl">Colore <span>Bianco</span></div>
+    <div class="cols"><a class="is-on" href="#"><img src="../box-assets/img/studio.jpg" alt="">Bianco</a><a href="https://guerralampadari.it/products/applique-box-nero"><img src="../box-assets/img/col-nero.jpg" alt="">Nero</a><a href="https://guerralampadari.it/products/applique-box-marrone"><img src="../box-assets/img/col-marrone.jpg" alt="">Marrone</a></div>
+    <div class="buyrow"><div class="qty" data-qty><button data-d="-" aria-label="Meno">–</button><input value="1" inputmode="numeric" aria-label="Quantità"><button data-d="+" aria-label="Più">+</button></div><button class="add" data-add><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.3"/><circle cx="18" cy="20" r="1.3"/><path d="M2.5 3.5h2.6l2.4 11.2h11.1l2-8H6.2"/></svg>Aggiungi al carrello</button></div>
+    <div class="trust"><div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h11v9H2zM13 9h4.5l3 3.2V15H13"/><circle cx="6" cy="17.5" r="1.6"/><circle cx="17" cy="17.5" r="1.6"/></svg>Pronta consegna, 3/4 giorni</div><div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h11a5 5 0 010 10H9"/><path d="M8 5L4 9l4 4"/></svg>Reso entro 14 giorni</div><div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="1.5"/><path d="M3 10h18M7 15h3"/></svg>Paga anche a rate</div><div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 7.8-8 9-4.6-1.2-8-4.5-8-9V6z"/><path d="M8.5 12l2.4 2.4 4.6-4.8"/></svg>Garanzia 2 anni</div></div>
+    <div class="visit"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 005 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.4"/></svg><span><b>Vienila a vedere accesa</b>Showroom Guerra Lampadari · Via E. Mattei 22, Gaggio di Marcon (VE)</span></div>
+  </div>
+</div>
+</div>
+
+<section class="state"><div class="wrap">
+  <div class="k rv">01 — Il carattere</div>
+  <h2 class="disp big rv" style="margin-top:22px">Un segno bianco sulla parete. <em>Una luce che non abbaglia.</em></h2>
+  <div class="row">
+    <div class="im rv"><img data-par="50" src="../box-assets/img/sala.jpg" alt="Box in sala da pranzo" loading="lazy"></div>
+    <div><div class="im b rv d1"><img data-par="30" src="../box-assets/img/tenda.jpg" alt="" loading="lazy"></div>
+      <p class="t rv d2">La luce è <em>indiretta</em>: Box illumina la parete invece degli occhi. Il volume è essenziale, in metallo bianco, e sparisce nell’architettura quando è spenta.</p></div>
+  </div>
+</div></section>
+
+<section class="story" data-ba-wrap><div class="wrap"><div class="g">
+  <div data-ba data-intro data-start="50" class="rv">
+    <img class="ba-on" src="../box-assets/img/box-on.jpg" alt="Box accesa">
+    <img class="ba-off" src="../box-assets/img/box-off.jpg" alt="Box spenta">
+    <div class="ba-stage" tabindex="0" role="slider" aria-label="Spenta e accesa"><div class="ba-bar"></div><div class="ba-knob"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg></div></div>
+    <span class="ba-lbl l">Spenta</span><span class="ba-lbl r">Accesa</span>
+  </div>
+  <div>
+    <div class="k rv" style="color:#999">02 — Spenta / accesa</div>
+    <h2 class="disp rv" style="margin-top:20px">Di giorno un volume. <em>La sera, un alone.</em></h2>
+    <p class="rv d1">Stessa parete, stessa Box. Trascina il cursore o usa l’interruttore: la luce calda 3000 K si apre sull’intonaco, sopra e sotto il corpo lampada.</p>
+    <div class="sw rv d2"><button data-ba-set="0">Spenta</button><button data-ba-set="100" class="on">Accesa</button></div>
+    <p class="note rv d3">Foto reali dalla scheda prodotto, scattate dallo stesso punto; la foto accesa è solo scalata e raddrizzata per allinearla.</p>
+  </div>
+</div></div></section>
+
+<section class="meas" id="misure"><div class="wrap">
+  <div class="head"><div><div class="k rv">03 — Le misure</div><h2 class="disp rv" style="margin-top:20px">Due lunghezze, <em>lo stesso profilo.</em></h2></div>
+    <div class="tog rv" role="group" aria-label="Misura nel disegno"><button class="is-on" data-size="s" data-label="Piccola 29 cm" data-price="64" data-old="77" data-sku="LAP808" data-w="12 W" data-lm="1080" data-len="29,2">Piccola 29,2 cm</button><button data-size="l" data-label="Grande 58 cm" data-price="94" data-old="113" data-sku="LAP807" data-w="24 W" data-lm="2160" data-len="58">Grande 58 cm</button></div></div>
+  <div class="canvas draw rv"><svg class="dwg" viewBox="0 0 860 240" role="img" aria-label="Disegno quotato Applique Box: piccola 29,2 × 10 × 4,5 cm, grande 58 × 10 × 4,5 cm" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#c8102e" stroke-width="1.4"/></marker></defs>
+<text x="40" y="40" class="dk">VISTA FRONTALE</text>
+<g class="dz-s">
+<rect class="dl" x="40" y="70" width="292" height="45" fill="none" stroke="currentColor" stroke-width="2"/>
+<line class="dl" x1="46" y1="106" x2="326" y2="106" stroke="currentColor" stroke-width="1" opacity=".55"/>
+<line class="dm" x1="40" y1="150" x2="332" y2="150" stroke="#c8102e" stroke-width="1.5" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<line x1="40" y1="122" x2="40" y2="158" stroke="#c8102e" stroke-width="1" opacity=".6"/><line x1="332" y1="122" x2="332" y2="158" stroke="#c8102e" stroke-width="1" opacity=".6"/>
+<text x="186.0" y="180" text-anchor="middle" class="dt">29,2 cm</text></g><g class="dz-l">
+<rect class="dl" x="40" y="70" width="580" height="45" fill="none" stroke="currentColor" stroke-width="2"/>
+<line class="dl" x1="46" y1="106" x2="614" y2="106" stroke="currentColor" stroke-width="1" opacity=".55"/>
+<line class="dm" x1="40" y1="150" x2="620" y2="150" stroke="#c8102e" stroke-width="1.5" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<line x1="40" y1="122" x2="40" y2="158" stroke="#c8102e" stroke-width="1" opacity=".6"/><line x1="620" y1="122" x2="620" y2="158" stroke="#c8102e" stroke-width="1" opacity=".6"/>
+<text x="330.0" y="180" text-anchor="middle" class="dt">58 cm</text></g>
+<line class="dm" x1="22" y1="70" x2="22" y2="115" stroke="#c8102e" stroke-width="1.5" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="14" y="98" text-anchor="end" class="dt sm">4,5</text>
+<text x="690" y="40" class="dk">FIANCO</text>
+<rect class="dl" x="690" y="70" width="100" height="45" fill="none" stroke="currentColor" stroke-width="2"/>
+<line x1="690" y1="70" x2="690" y2="115" stroke="currentColor" stroke-width="5"/>
+<line class="dm" x1="690" y1="150" x2="790" y2="150" stroke="#c8102e" stroke-width="1.5" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="740" y="180" text-anchor="middle" class="dt">10 cm</text>
+<text x="805" y="98" class="dt sm">4,5</text>
+<text x="690" y="215" class="dk sm2">PARETE ←</text>
+</svg></div>
+  <div class="two">
+    <div class="side rv"><p>Profilo di 10 × 4,5 cm in entrambe le misure: cambia solo la lunghezza, e con lei la potenza — <b>12 W</b> e <b>1080 lumen</b> per la piccola, <b>24 W</b> e <b>2160 lumen</b> per la grande.</p><a class="dlink" href="#"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg>Istruzioni di montaggio (PDF)</a></div>
+    <div class="rv d1"><table class="spec"><tr><th>Misure</th><td>Piccola 29,2 × 10 × 4,5 cm<br>Grande 58 × 10 × 4,5 cm</td></tr><tr><th>Materiale</th><td>Metallo</td></tr><tr><th>Colore</th><td>Bianco (anche Nero e Marrone)</td></tr><tr><th>Sorgente</th><td>LED integrato · 12 W, 1080 lm (piccola) · 24 W, 2160 lm (grande)</td></tr><tr><th>Temperatura colore</th><td>3000 K, luce calda</td></tr><tr><th>Emissione</th><td>Luce indiretta</td></tr><tr><th>Grado IP</th><td>IP20 · per interni</td></tr><tr><th>Dimmerabile</th><td>No</td></tr><tr><th>Peso di spedizione</th><td>0,9 kg (piccola) · 1,4 kg (grande)</td></tr><tr><th>Codice</th><td>LAP808 (piccola) · LAP807 (grande)</td></tr></table></div>
+  </div>
+</div></section>
+
+<section class="homes"><div class="wrap">
+  <div class="head"><div><div class="k rv">04 — Nelle case</div><h2 class="disp rv" style="margin-top:20px">Dove vive <em>Box.</em></h2></div><p class="rv">Foto reali dalla scheda prodotto: corridoi, scale, bagni, sale. Da sola o in serie.</p></div>
+  <div class="mas">
+    <figure class="m1 rv"><div class="ph"><img src="../box-assets/img/scala.jpg" alt="" loading="lazy"></div><figcaption><em>Sulla scala</em></figcaption></figure>
+    <figure class="m2 rv d1"><div class="ph"><img src="../box-assets/img/ingresso.jpg" alt="" loading="lazy"></div><figcaption><em>All’ingresso</em></figcaption></figure>
+    <figure class="m3 rv d2"><div class="ph"><img src="../box-assets/img/gradini2.jpg" alt="" loading="lazy"></div><figcaption><em>Sopra i gradini</em></figcaption></figure>
+    <figure class="m4 rv"><div class="ph"><img src="../box-assets/img/soggiorno.jpg" alt="" loading="lazy"></div><figcaption><em>In soggiorno</em></figcaption></figure>
+    <figure class="m5 rv d1"><div class="ph"><img src="../box-assets/img/bagno.jpg" alt="" loading="lazy" style="object-position:50% 40%"></div><figcaption><em>Due Box in bagno</em></figcaption></figure>
+  </div>
+</div></section>
+
+<section class="revs" id="recensioni"><div class="wrap"><div class="g">
+  <div class="rv"><div class="k">05 — Recensioni</div><div class="score" style="margin-top:24px">4,8<small> / 5</small></div><span class="stars" role="img" aria-label="4,8 su 5"><svg viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></svg></span><div class="meta">23 recensioni verificate sulla scheda attuale</div></div>
+  <div class="qs"><blockquote class="q rv"><p>Ottima applique, lineare, moderna e di ottima fattura. Consigliata!</p><cite>Cliente verificato</cite></blockquote>
+<blockquote class="q rv"><p>Ho acquistato queste applique molto belle dal punto di vista estetico ma soprattutto con un’ottima qualità di luce. Facili da montare. Le consiglio</p><cite>Cliente verificato</cite></blockquote>
+<blockquote class="q rv"><p>Lampada dalla linea pulita, ottima illuminazione per salotto</p><cite>Cliente verificato</cite></blockquote>
+<blockquote class="q rv"><p>Di acquistare tranquillamente nel vostro sito per i prodotti sono validi (sono un elettricista)</p><cite>Cliente verificato</cite></blockquote></div>
+</div></div></section>
+
+<section class="brand"><div class="wrap"><div class="g">
+  <h2 class="disp big rv">Al vostro fianco <em>da oltre 50 anni.</em></h2>
+  <div class="facts rv d1"><div><b>Showroom</b>Via E. Mattei 22, Gaggio di Marcon (VE)</div><div><b>15.000</b>clienti all’anno</div><div><b>24 ore</b>tempo medio di risposta dell’assistenza, lun–ven</div></div>
+</div></div></section>
+
+<section class="sec"><div class="wrap"><h2 class="disp rv">Potrebbe <em>piacerti</em> anche</h2><div class="rel"><a href="#" class="rv d0"><div class="ri"><img src="../box-assets/img/x-nero.jpg" alt="" loading="lazy"></div><b>Applique Box – Nero</b><span>da €61,60</span></a><a href="#" class="rv d1"><div class="ri"><img src="../box-assets/img/x-box360.jpg" alt="" loading="lazy"></div><b>Applique Box 360° – Bianco</b><span>da €86,00</span></a><a href="#" class="rv d2"><div class="ri"><img src="../box-assets/img/x-acrilico.jpg" alt="" loading="lazy"></div><b>Applique Acrilico</b><span>da €67,00</span></a><a href="#" class="rv d3"><div class="ri"><img src="../box-assets/img/x-battery.jpg" alt="" loading="lazy"></div><b>Applique Battery – Bianco</b><span>€48,00</span></a></div></div></section>
+<section class="sec" style="padding-top:0"><div class="wrap"><h2 class="disp rv">Domande <em>frequenti</em></h2><div class="faq rv"><details open><summary>Quando verrà spedito il mio ordine?</summary><p>Il prodotto è in pronta consegna: lo ricevi in 3/4 giorni lavorativi. La spedizione è gratuita sopra €99.</p></details>
+<details><summary>Posso effettuare un reso?</summary><p>Sì, entro 14 giorni dalla consegna. La spedizione del reso è a carico del cliente e il prodotto va restituito con imballo integro e completo.</p></details>
+<details><summary>Come posso richiedere la fattura?</summary><p>Dopo l’ordine ricevi una mail con un modulo per i dati di fatturazione; poi emettiamo la fattura.</p></details>
+<details><summary>Questo prodotto ha una garanzia?</summary><p>Sì, 2 anni di garanzia sulle componenti elettroniche.</p></details>
+<details><summary>La lampadina è inclusa?</summary><p>Box ha il LED integrato: 12 W (1080 lumen) nella misura piccola, 24 W (2160 lumen) nella grande, luce calda 3000 K.</p></details>
+<details><summary>Si può regolare l’intensità?</summary><p>No, Box non è dimmerabile.</p></details></div></div></section>
+</main>
+<footer><div class="wrap"><div class="mark">Guerra <em>Lampadari</em></div><div class="cols3"><div><b>Showroom</b>Via E. Mattei, 22 · Gaggio di Marcon (VE)</div><div><b>Assistenza</b>Lun–ven 8:30–12:00 e 15:30–19:00</div><div><b>Mockup di prova</b>Pagina dimostrativa, non collegata al negozio. Nessun ordine viene effettuato.</div></div></div></footer>
+<div class="sticky"><div class="wrap"><img src="../box-assets/img/studio.jpg" alt=""><div class="n"><b>Applique Box</b><span data-v-label>Piccola 29 cm</span></div><div class="p" data-v-price>€64,00</div><button class="add" data-add>Aggiungi al carrello</button></div></div>
+<div id="cart" aria-hidden="true"><div class="sh" data-close-cart></div><div class="pn" role="dialog" aria-label="Carrello">
+<header><b>Il tuo carrello</b><button data-close-cart aria-label="Chiudi">×</button></header>
+<div class="ship"><span data-ship-msg></span><i><span data-ship-bar></span></i></div>
+<div data-lines></div>
+<footer><div class="tot"><span>Subtotale</span><span data-total>€0,00</span></div><small>IVA inclusa · Pronta consegna in 3/4 giorni lavorativi · Paga anche a rate</small>
+<button class="add" data-checkout>Procedi all’ordine</button><div class="demo" data-demo-note>Pagina dimostrativa: qui partirebbe il checkout Shopify. Nessun ordine viene effettuato.</div></footer>
+</div></div>
+<script src="../box-assets/box.js"></script>
+</body></html>
