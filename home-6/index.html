@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guerra Lampadari | Guida alla luce</title>
+<meta name="claude:search" content="Homepage di un negozio di lampade e lampadari in stile editoriale premium (Flos, Foscarini, Marset), in italiano. Spiega come scegliere la luce per ambiente, presenta best seller con prezzi e stelle, progetti su misura, showroom a Gaggio di Marcon, guide e recensioni. Layout bianco, rosso e nero con grandi foto.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--red:#c8102e;--ink:#111;--mute:#6b6b6b;--line:#e4e4e4;--soft:#f4f4f2;--pad:clamp(20px,4.2vw,60px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Hanken Grotesk",system-ui,sans-serif;font-weight:400;color:var(--ink);background:#fff;line-height:1.55;font-size:17px;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit;color:inherit}
+h1,h2,h3{font-weight:500;line-height:1.08;letter-spacing:-.02em}
+.wrap{padding-left:var(--pad);padding-right:var(--pad);max-width:1440px;margin:0 auto}
+.ph{background:var(--soft);overflow:hidden}
+.eyebrow{font-size:13px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-bottom:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--red);color:#fff;border:0;padding:16px 30px;font-weight:500;font-size:16px;cursor:pointer;border-radius:0;transition:background .2s}
+.btn:hover{background:#a50d26}
+.btn.line{background:#fff;color:var(--ink);border:1px solid var(--ink)}
+.btn.line:hover{background:var(--ink);color:#fff}
+.lnk{font-weight:500;border-bottom:1px solid currentColor;padding-bottom:2px}
+.lnk:hover{color:var(--red)}
+.price{font-weight:500}
+.price s{color:var(--mute);font-weight:400;margin-left:8px}
+.stars{font-size:14px;color:var(--ink);white-space:nowrap}
+.stars i{font-style:normal;color:var(--red)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* 0 header */
+header{height:100px;border-bottom:1px solid var(--line);background:#fff;position:relative;z-index:20}
+header .wrap{height:100%;display:flex;align-items:center;gap:40px}
+.logo{height:46px;width:auto;flex:none}
+.logo img{width:auto;height:100%;object-fit:contain}
+nav{display:flex;gap:34px;font-weight:500;font-size:16px}
+nav a:hover{color:var(--red)}
+.hd-right{margin-left:auto;display:flex;align-items:center;gap:26px}
+.hd-cta{font-weight:500;font-size:15px;border-bottom:1px solid var(--ink);padding-bottom:2px}
+.hd-cta:hover{color:var(--red);border-color:var(--red)}
+.icons{display:flex;gap:18px;align-items:center}
+.icon{background:none;border:0;cursor:pointer;position:relative;width:28px;height:28px;display:grid;place-items:center}
+.icon svg{width:22px;height:22px;fill:none;stroke:var(--ink);stroke-width:1.6}
+.cnt{position:absolute;top:-4px;right:-6px;background:var(--red);color:#fff;font-size:11px;font-weight:600;min-width:17px;height:17px;border-radius:9px;display:grid;place-items:center;padding:0 4px}
+.burger{display:none}
+@media (max-width:1100px){header .wrap{gap:20px}nav{gap:22px;font-size:15px}.hd-cta{display:none}}
+@media (max-width:860px){
+ header{height:76px}.logo{height:36px}
+ .burger{display:grid}
+ nav{display:none;position:absolute;top:76px;left:0;right:0;background:#fff;flex-direction:column;gap:0;border-bottom:1px solid var(--line)}
+ nav.open{display:flex}
+ nav a{padding:18px var(--pad);border-top:1px solid var(--line)}
+ .hd-right{gap:6px}
+ .icons{gap:10px}
+}
+
+/* 1 hero */
+.hero{position:relative;height:820px;background:var(--soft)}
+.hero .ph{position:absolute;inset:0}
+.hero-card{position:absolute;left:var(--pad);bottom:64px;background:#fff;padding:48px 52px 44px;width:min(560px,calc(100% - 2*var(--pad)))}
+.hero-card h1{font-size:clamp(44px,6vw,76px);margin-bottom:20px}
+.hero-card p{font-size:19px;color:#333;margin-bottom:30px;max-width:44ch}
+.hero-act{display:flex;align-items:center;gap:28px;flex-wrap:wrap}
+@media (max-width:860px){
+ .hero{height:auto}
+ .hero .ph{position:relative;height:460px}
+ .hero-card{position:relative;left:auto;bottom:auto;width:100%;padding:34px var(--pad) 40px}
+ .hero-card h1{font-size:46px}
+}
+
+/* 2 dichiarazione */
+.state{height:420px;display:grid;place-items:center;text-align:center}
+.state p{font-size:clamp(26px,3.5vw,46px);line-height:1.2;font-weight:500;letter-spacing:-.02em;max-width:24em}
+@media (max-width:860px){.state{height:auto;padding:80px 0}.state p{font-size:27px}}
+
+/* 3 ambienti */
+.rooms{border-top:1px solid var(--line)}
+.room{display:grid;grid-template-columns:58% 42%;height:500px;border-bottom:1px solid var(--line)}
+.room:nth-child(even){grid-template-columns:42% 58%}
+.room:nth-child(even) .ph{order:2}
+.room-t{padding:40px clamp(28px,5vw,80px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.room-t h2{font-size:clamp(30px,3.2vw,46px);margin-bottom:18px;max-width:12em}
+.room-t .rec{color:var(--mute);margin-bottom:28px;font-size:16px}
+.room-t .rec b{color:var(--ink);font-weight:500}
+@media (max-width:860px){
+ .room,.room:nth-child(even){grid-template-columns:1fr;height:auto}
+ .room .ph,.room:nth-child(even) .ph{order:0;height:340px}
+ .room-t{padding:32px var(--pad) 44px}
+}
+
+/* 4 come scegliere */
+.how{height:800px;padding-top:88px}
+.how h2{font-size:clamp(32px,3.6vw,50px);margin-bottom:56px;max-width:14em}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:36px}
+.step .ph{height:300px;margin-bottom:24px}
+.step .n{font-size:14px;font-weight:600;color:var(--red);letter-spacing:.08em;margin-bottom:6px}
+.step h3{font-size:26px;margin-bottom:10px}
+.step p{color:#333;font-size:16.5px}
+@media (max-width:860px){
+ .how{height:auto;padding:64px 0}
+ .steps{grid-template-columns:1fr;gap:44px}
+ .step .ph{height:260px}
+}
+
+/* 5 flower */
+.story{display:grid;grid-template-columns:58% 42%;height:900px;background:var(--soft)}
+.story .ph{height:100%}
+.story-t{padding:50px clamp(28px,5vw,80px);display:flex;flex-direction:column;justify-content:center}
+.story-t h2{font-size:clamp(34px,3.6vw,52px);margin-bottom:26px}
+.cols{margin-bottom:22px}
+.cols h3{font-size:15px;font-weight:600;margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{border:1px solid #cfcfcf;background:#fff;padding:5px 14px;font-size:15px}
+blockquote{border-left:2px solid var(--red);padding-left:20px;margin:14px 0 30px;font-size:18px;line-height:1.5}
+blockquote cite{display:block;margin-top:8px;font-style:normal;color:var(--mute);font-size:14px}
+.story-buy{display:flex;align-items:center;flex-wrap:wrap;gap:14px 26px}
+.story-buy .price{font-size:26px}
+@media (max-width:860px){
+ .story{grid-template-columns:1fr;height:auto}
+ .story .ph{height:420px}
+ .story-t{padding:40px var(--pad) 54px}
+}
+
+/* 6 best seller */
+.best{height:650px;padding-top:76px}
+.best-h{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:34px}
+.best-h h2{font-size:clamp(30px,3.2vw,44px)}
+.arrows{display:flex;gap:10px}
+.arrows button{width:48px;height:48px;border:1px solid var(--ink);background:#fff;font-size:24px;line-height:1;cursor:pointer;padding-bottom:3px}
+.arrows button:hover{background:var(--ink);color:#fff}
+.track{display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 calc(-1*var(--pad));padding:0 var(--pad);scroll-padding-left:var(--pad)}
+.track::-webkit-scrollbar{display:none}
+.card{flex:0 0 calc((100% - 48px)/3);min-width:0;scroll-snap-align:start}
+.card .ph{height:290px;margin-bottom:16px}
+.card h3{font-size:21px;margin-bottom:4px}
+.card-m{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+.card .btn{padding:11px 22px;font-size:15px}
+@media (max-width:860px){
+ .best{height:auto;padding:64px 0}
+ .card{flex-basis:78%}
+ .arrows{display:none}
+}
+
+/* 7 su misura */
+.custom{display:grid;grid-template-columns:1fr 1fr;height:800px;margin-top:0;border-top:1px solid var(--line)}
+.custom figure{position:relative;height:100%}
+.custom figcaption{position:absolute;left:0;bottom:0;background:#fff;padding:14px 20px;font-size:14px;color:#333;max-width:80%}
+.custom-t{padding:50px clamp(28px,5vw,80px);display:flex;flex-direction:column;justify-content:center}
+.custom-t h2{font-size:clamp(30px,3.2vw,44px);margin-bottom:22px}
+.custom-t>p{color:#333;margin-bottom:28px}
+.custom-t>p a{border-bottom:1px solid var(--red);color:var(--ink);font-weight:500;word-break:break-word}
+.flow{list-style:none;border-top:1px solid var(--line);margin-bottom:32px}
+.flow li{display:flex;gap:18px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line);font-weight:500}
+.flow b{color:var(--red);font-weight:600;font-size:14px;width:20px}
+@media (max-width:860px){
+ .custom{grid-template-columns:1fr;height:auto}
+ .custom figure{height:380px}
+ .custom-t{padding:40px var(--pad) 54px}
+}
+
+/* 8 showroom */
+.show{height:800px;padding-top:80px}
+.show-g{display:grid;grid-template-columns:5fr 7fr;gap:60px;height:620px}
+.show-t h2{font-size:clamp(32px,3.6vw,50px);margin-bottom:22px}
+.addr{font-size:19px;margin-bottom:6px}
+.near{color:var(--mute);margin-bottom:22px}
+.hours{border-top:1px solid var(--line);margin-bottom:20px}
+.hours div{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line);font-size:16px}
+.hours dt{color:var(--mute)}
+.hours dd{font-weight:500;text-align:right}
+.free{font-weight:500;margin-bottom:24px}
+.show-btns{display:flex;gap:12px;flex-wrap:wrap}
+.show-m{display:grid;grid-template-rows:1fr 1fr;gap:20px;min-height:0}
+.show-m>*{min-height:0}
+.map{background:var(--soft);position:relative}
+.map iframe{width:100%;height:100%;border:0;display:block}
+@media (max-width:860px){
+ .show{height:auto;padding:64px 0}
+ .show-g{grid-template-columns:1fr;height:auto;gap:36px}
+ .show-m{grid-template-rows:none;gap:16px}
+ .show-m .ph,.map{height:280px}
+}
+
+/* 9 guide */
+.guides{height:600px;padding-top:60px}
+.guides h2{font-size:clamp(30px,3.2vw,44px);margin-bottom:32px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:36px}
+.gc{display:grid;grid-template-columns:44% 56%;gap:24px;align-items:center}
+.gc .ph{height:300px}
+.gc time{font-size:13px;color:var(--mute);letter-spacing:.06em;text-transform:uppercase;display:block;margin-bottom:10px}
+.gc h3{font-size:22px;margin-bottom:16px;line-height:1.2}
+.gc:hover h3{color:var(--red)}
+@media (max-width:860px){
+ .guides{height:auto;padding:64px 0}
+ .g2{grid-template-columns:1fr}
+ .gc{grid-template-columns:1fr;gap:16px}
+ .gc .ph{height:240px}
+}
+
+/* 10 recensioni */
+.revs{height:520px;background:var(--soft);padding-top:80px}
+.revs h2{font-size:clamp(28px,3vw,40px);margin-bottom:44px}
+.r3{display:grid;grid-template-columns:repeat(3,1fr);gap:44px}
+.r3 q{display:block;quotes:none;font-size:19px;line-height:1.45;margin-bottom:18px}
+.r3 span{font-size:14px;color:var(--mute);font-weight:500}
+@media (max-width:860px){
+ .revs{height:auto;padding:64px 0}
+ .r3{grid-template-columns:1fr;gap:34px}
+}
+
+/* 11 footer */
+footer{background:#000;color:#fff;height:560px;padding-top:70px}
+.nl{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;padding-bottom:50px;border-bottom:1px solid #333}
+.nl h2{font-size:clamp(26px,2.8vw,38px);max-width:12em}
+.nl form{display:flex;flex:0 1 520px;width:100%}
+.nl input{flex:1;min-width:0;background:transparent;border:1px solid #666;border-right:0;padding:15px 18px;color:#fff;border-radius:0}
+.nl input::placeholder{color:#999}
+.nl input:focus{outline:2px solid #fff;outline-offset:-2px}
+.f-g{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:40px;padding:44px 0 36px}
+.f-logo{background:#fff;display:inline-block;padding:8px 12px;height:58px;margin-bottom:16px}
+.f-logo img{width:auto;height:100%;object-fit:contain}
+footer h3{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#999;font-weight:500;margin-bottom:12px}
+footer p,footer li{color:#ddd;font-size:15.5px;line-height:1.6}
+footer ul{list-style:none}
+.pay{display:flex;flex-wrap:wrap;gap:8px 10px}
+.pay span{border:1px solid #444;padding:4px 12px;font-size:13.5px;color:#ddd}
+@media (max-width:860px){
+ footer{height:auto;padding:56px 0 40px}
+ .nl{flex-direction:column;align-items:stretch;gap:24px}
+ .nl form{flex:none}
+ .f-g{grid-template-columns:1fr;gap:30px}
+}
+
+/* modal + toast */
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.45);display:none;align-items:center;justify-content:center;z-index:50;padding:20px}
+.ov.on{display:flex}
+.modal{background:#fff;width:100%;max-width:440px;padding:32px;position:relative}
+.modal h3{font-size:24px;margin-bottom:4px}
+.modal .sub{color:var(--mute);margin-bottom:20px;font-size:15px}
+.opts{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.opts button{border:1px solid #cfcfcf;background:#fff;padding:10px 16px;cursor:pointer;font-size:15px}
+.opts button[aria-pressed="true"]{border-color:var(--ink);background:var(--ink);color:#fff}
+.x{position:absolute;top:10px;right:14px;background:none;border:0;font-size:28px;cursor:pointer;line-height:1}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);background:var(--ink);color:#fff;padding:13px 22px;font-size:15px;opacity:0;pointer-events:none;transition:.25s;z-index:60;max-width:calc(100% - 40px)}
+.toast.on{opacity:1;transform:translateX(-50%)}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="wrap">
+  <a class="logo" href="https://guerralampadari.it/" aria-label="Guerra Lampadari"><img src="https://guerralampadari.it/cdn/shop/files/logo_guerra.png?v=1715360779" alt="Guerra Lampadari"></a>
+  <nav id="nav" aria-label="Principale">
+   <a href="https://guerralampadari.it/collections/all">Prodotti</a>
+   <a href="#ambienti">Ambienti</a>
+   <a href="#showroom">Showroom</a>
+   <a href="#guide">Guide</a>
+  </nav>
+  <div class="hd-right">
+   <a class="hd-cta" href="#su-misura">Prenota consulenza</a>
+   <div class="icons">
+    <button class="icon" aria-label="Cerca"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
+    <a class="icon" href="https://guerralampadari.it/account" aria-label="Account"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg></a>
+    <button class="icon" aria-label="Carrello"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 016 0v2"/></svg><span class="cnt" id="cnt">0</span></button>
+    <button class="icon burger" id="burger" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+   </div>
+  </div>
+ </div>
+</header>
+
+<main>
+<section class="hero">
+ <div class="ph"><img src="https://cdn.shopify.com/s/files/1/0826/8165/9734/files/6B98F936-F88F-4483-B795-F158B6561ABF.jpg" alt="Sospensioni in vetro soffiato Flower sopra un tavolo"></div>
+ <div class="hero-card">
+  <h1>Luce per ogni stanza.</h1>
+  <p>Sospensioni in vetro soffiato, applique, sistemi a binario e lampade da esterno.</p>
+  <div class="hero-act">
+   <a class="btn" href="https://guerralampadari.it/collections/all">Scopri le lampade</a>
+   <a class="lnk" href="#su-misura">Prenota una consulenza</a>
+  </div>
+ </div>
+</section>
+
+<section class="state">
+ <div class="wrap"><p>Un negozio di lampade a Gaggio di Marcon, dove puoi vederle accese e farti consigliare.</p></div>
+</section>
+
+<section class="rooms" id="ambienti">
+ <article class="room">
+  <div class="ph"><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0826/8165/9734/files/rigaambientata.png" alt="Soggiorno illuminato con applique Riga"></div>
+  <div class="room-t">
+   <p class="eyebrow">Soggiorno</p>
+   <h2>La luce che illumina il soggiorno.</h2>
+   <p class="rec">Prodotti consigliati: <b>Bola</b>, <b>Flower Metal</b></p>
+   <a class="lnk" href="https://guerralampadari.it/collections/soggiorno">Scopri →</a>
+  </div>
+ </article>
+ <article class="room">
+  <div class="ph"><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0826/8165/9734/files/22bd478e-b52e-4cdb-a34f-eac349320fa6.jpg" alt="Cucina con sistema di illuminazione a binario"></div>
+  <div class="room-t">
+   <p class="eyebrow">Cucina</p>
+   <h2>Binari e sistemi per la cucina.</h2>
+   <p class="rec">Prodotti consigliati: <b>Binari e sistemi</b></p>
+   <a class="lnk" href="https://guerralampadari.it/collections/lampadari-cucina">Scopri →</a>
+  </div>
+ </article>
+ <article class="room">
+  <div class="ph"><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0826/8165/9734/files/bcd462a1-4c40-4c9d-a952-f5b6e71565a7.jpg" alt="Camera da letto con applique"></div>
+  <div class="room-t">
+   <p class="eyebrow">Camera da letto</p>
+   <h2>Applique per la camera da letto.</h2>
+   <p class="rec">Prodotti consigliati: <b>Riga</b>, <b>Box</b></p>
+   <a class="lnk" href="https://guerralampadari.it/collections/lampadario-camera-da-letto">Scopri →</a>
+  </div>
+ </article>
+</section>
+
+<section class="how">
+ <div class="wrap">
+  <p class="eyebrow">Guida alla luce</p>
+  <h2>Come scegliere la luce.</h2>
+  <div class="steps">
+   <div class="step">
+    <div class="ph"><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0826/8165/9734/files/GL1899_GL18005_GL18007_62992b51-d9b1-4a96-9f06-d4da3bc58b72.jpg" alt="Sospensioni Bola in tre dimensioni"></div>
+    <p class="n">01</p><h3>Dimensione</h3>
+    <p>Bola Ø 15, 20, 25 cm. Riga in 4 lunghezze: 24, 41, 61, 83 cm.</p>
+   </div>
+   <div class="step">
+    <div class="ph"><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0826/8165/9734/files/GL_808_807_a9f075e9-022f-4f62-b8ef-812758e17ff3.jpg" alt="Applique Box con LED integrato"></div>
+    <p class="n">02</p><h3>Tipo di luce</h3>
+    <p>Box: LED integrato 12/24 W, 3000 K.</p>
+   </div>
+   <div class="step">
+    <div class="ph"><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0826/8165/9734/files/f4fb8749-42b5-4193-a7fe-3a0c07d964a9.jpg" alt="Punto luce sopra il tavolo da pranzo"></div>
+    <p class="n">03</p><h3>Dove metterla</h3>
+    <p>Punto luce sopra il tavolo, anche decentrato: <a class="lnk" href="#guide">leggi la guida</a>.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="story">
+ <div class="ph"><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0826/8165/9734/files/EE8BF3FE-4E3A-42D7-90F9-5202F9EDF979.jpg" alt="Sospensione Flower in vetro soffiato"></div>
+ <div class="story-t">
+  <p class="eyebrow">Storia di prodotto</p>
+  <h2>Sospensione Flower</h2>
+  <div class="cols">
+   <h3>Flower Trasparente</h3>
+   <div class="chips"><span>Grigio Fumè</span><span>Ambra</span><span>Trasparente</span></div>
+  </div>
+  <div class="cols">
+   <h3>Flower Metal</h3>
+   <div class="chips"><span>Oro</span><span>Cromo</span><span>Verde</span><span>Rame</span><span>Blu</span></div>
+  </div>
+  <blockquote>“Rispecchia fedelmente quanto pubblicizzato e dal vivo le lampade sono ancora più belle. Spedizione velocissima! Super consigliato”<cite>Flower Metal</cite></blockquote>
+  <div class="story-buy">
+   <span class="price">da €86,00 <s>€103,00</s></span>
+   <span class="stars"><i>★</i> 5,0 (44) · Trasparente</span>
+  </div>
+  <div style="margin-top:24px"><a class="btn" href="https://guerralampadari.it/collections/all">Acquista Flower</a></div>
+ </div>
+</section>
+
+<section class="best">
+ <div class="wrap">
+  <div class="best-h">
+   <h2>Best seller</h2>
+   <div class="arrows"><button id="prev" aria-label="Precedenti">‹</button><button id="next" aria-label="Successivi">›</button></div>
+  </div>
+  <div class="track" id="track">
+   <article class="card" data-name="Bola" data-opts="Ø 15 cm|Ø 20 cm|Ø 25 cm">
+    <div class="ph"><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0826/8165/9734/files/GL1899_GL18005_GL18007_62992b51-d9b1-4a96-9f06-d4da3bc58b72.jpg" alt="Bola"></div>
+    <h3>Bola</h3>
+    <div class="card-m"><span class="price">da €58,00 <s>€70,00</s></span><span class="stars"><i>★</i> 5,0 (80)</span></div>
+    <button class="btn add">Aggiungi</button>
+   </article>
+   <article class="card" data-name="Flower Trasparente" data-opts="Grigio Fumè|Ambra|Trasparente">
+    <div class="ph"><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0826/8165/9734/files/b9f78b79-9277-451a-a2be-8e6d5df5207b.jpg" alt="Flower Trasparente"></div>
+    <h3>Flower Trasparente</h3>
+    <div class="card-m"><span class="price">da €86,00 <s>€103,00</s></span><span class="stars"><i>★</i> 5,0 (44)</span></div>
+    <button class="btn add">Aggiungi</button>
+   </article>
+   <article class="card" data-name="Flower Metal" data-opts="Oro|Cromo|Verde|Rame|Blu">
+    <div class="ph"><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0826/8165/9734/files/EE8BF3FE-4E3A-42D7-90F9-5202F9EDF979.jpg" alt="Flower Metal"></div>
+    <h3>Flower Metal</h3>
+    <div class="card-m"><span class="price">da €86,00 <s>€103,00</s></span><span class="stars"><i>★</i> 4,9 (17)</span></div>
+    <button class="btn add">Aggiungi</button>
+   </article>
+   <article class="card" data-name="Riga" data-opts="24 cm|41 cm|61 cm|83 cm">
+    <div class="ph"><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0826/8165/9734/files/da5188e1-da99-44e7-8ab8-3a5bf9e2ab5b.jpg" alt="Riga"></div>
+    <h3>Riga</h3>
+    <div class="card-m"><span class="price">da €37,00 <s>€44,00</s></span><span class="stars"><i>★</i> 4,9 (85)</span></div>
+    <button class="btn add">Aggiungi</button>
+   </article>
+   <article class="card" data-name="Box" data-opts="LED 12 W|LED 24 W">
+    <div class="ph"><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0826/8165/9734/files/GL_808_807_a9f075e9-022f-4f62-b8ef-812758e17ff3.jpg" alt="Box"></div>
+    <h3>Box</h3>
+    <div class="card-m"><span class="price">da €64,00 <s>€77,00</s></span><span class="stars"><i>★</i> 4,8 (23)</span></div>
+    <button class="btn add">Aggiungi</button>
+   </article>
+   <article class="card" data-name="Olly" data-opts="">
+    <div class="ph"><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0826/8165/9734/files/GL_801_802_803_822_risultato_01a9b334-1424-4184-aeed-38ba20660c07.png" alt="Olly"></div>
+    <h3>Olly</h3>
+    <div class="card-m"><span class="price">da €32,00 <s>€38,00</s></span><span class="stars"><i>★</i> 4,8 (16)</span></div>
+    <button class="btn add">Aggiungi</button>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="custom" id="su-misura">
+ <figure class="ph"><img loading="lazy" src="https://guerralampadari.it/cdn/shop/files/LSP6608-crop.jpg" alt="Angel, decine di sfere sopra un tavolo in un progetto reale"><figcaption>Angel, in un progetto reale: decine di sfere sopra un tavolo</figcaption></figure>
+ <div class="custom-t">
+  <p class="eyebrow">Progetti su misura</p>
+  <h2>Devi progettare i punti luce o il tuo progetto è lungo?</h2>
+  <p>Prendi appuntamento dal lunedì al venerdì o il sabato mattina scrivendo a: <a href="mailto:info@guerralampadari.it">info@guerralampadari.it</a></p>
+  <ol class="flow">
+   <li><b>1</b>Manda foto o pianta</li>
+   <li><b>2</b>Ricevi una proposta</li>
+   <li><b>3</b>Vieni in showroom</li>
+  </ol>
+  <div><a class="btn" href="mailto:info@guerralampadari.it">Scrivici</a></div>
+ </div>
+</section>
+
+<section class="show" id="showroom">
+ <div class="wrap">
+  <div class="show-g">
+   <div class="show-t">
+    <p class="eyebrow">Showroom</p>
+    <h2>Vieni a vederle accese.</h2>
+    <p class="addr">Via E. Mattei, 22 · 30020 Gaggio di Marcon (VE)</p>
+    <p class="near">A 10 minuti dall'aeroporto di Venezia</p>
+    <dl class="hours">
+     <div><dt>Lunedì</dt><dd>15:30 – 19:30</dd></div>
+     <div><dt>Martedì – Sabato</dt><dd>8:30 – 12:30 · 15:30 – 19:30</dd></div>
+     <div><dt>Domenica e festivi</dt><dd>chiuso</dd></div>
+    </dl>
+    <p class="free">Ingresso libero, anche solo per una consulenza.</p>
+    <div class="show-btns">
+     <a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=Guerra+Lampadari+Via+E.+Mattei+22+Gaggio+di+Marcon">Indicazioni</a>
+     <a class="btn line" href="#su-misura">Prenota</a>
+    </div>
+   </div>
+   <div class="show-m">
+    <div class="ph"><img loading="lazy" src="https://guerralampadari.it/cdn/shop/files/326215178_881246466541544_3892783394372785953_n_94762aff-8fbb-4e94-8ea6-ad1ed088d684.png" alt="La vetrina dello showroom Guerra Lampadari"></div>
+    <div class="map"><iframe loading="lazy" title="Guerra Lampadari, Via E. Mattei 22, Gaggio di Marcon" src="https://www.google.com/maps?q=Guerra+Lampadari+Via+E.+Mattei+22+Gaggio+di+Marcon&amp;output=embed" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="guides" id="guide">
+ <div class="wrap">
+  <h2>Guide e consigli</h2>
+  <div class="g2">
+   <a class="gc" href="https://guerralampadari.it/blogs/news">
+    <div class="ph"><img loading="lazy" src="https://guerralampadari.it/cdn/shop/articles/img-1784875406852_9d84897e-1a38-4f42-a485-fd9f8467f32c.jpg" alt="Camera da letto con lampade"></div>
+    <div><time>25 feb 2025</time><h3>Guida nella scelta delle lampade per Camera da Letto</h3><span class="lnk">Leggi la guida →</span></div>
+   </a>
+   <a class="gc" href="https://guerralampadari.it/blogs/news">
+    <div class="ph"><img loading="lazy" src="https://guerralampadari.it/cdn/shop/articles/img-1784304869576.jpg" alt="Punto luce decentrato sopra il tavolo"></div>
+    <div><time>9 gen 2025</time><h3>Punto luce decentrato sopra il tavolo: soluzioni pratiche ed eleganti</h3><span class="lnk">Leggi la guida →</span></div>
+   </a>
+  </div>
+ </div>
+</section>
+
+<section class="revs">
+ <div class="wrap">
+  <h2>265 recensioni sui sei best seller</h2>
+  <div class="r3">
+   <figure><q>Abbiamo realizzato una soluzione con 5 sospensioni e rosone decentrato… veramente oltre le aspettative! Protagonista della nostra sala!</q><span>Flower Trasparente</span></figure>
+   <figure><q>Ottimo prodotto! Consegna veloce, arrivato dopo 28h</q><span>Riga</span></figure>
+   <figure><q>Ho acquistato queste applique molto belle dal punto di vista estetico ma soprattutto con un'ottima qualità di luce. Facili da montare.</q><span>Box</span></figure>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="nl">
+   <h2>Iscriviti alla newsletter.</h2>
+   <form id="nlf"><input type="email" required placeholder="La tua email" aria-label="Email"><button class="btn" type="submit">Iscriviti</button></form>
+  </div>
+  <div class="f-g">
+   <div>
+    <div class="f-logo"><img loading="lazy" src="https://guerralampadari.it/cdn/shop/files/logo_guerra.png?v=1715360779" alt="Guerra Lampadari"></div>
+    <p>Via E. Mattei, 22<br>30020 Gaggio di Marcon (VE)</p>
+    <p style="margin-top:10px">Lunedì 15:30 – 19:30<br>Martedì – Sabato 8:30 – 12:30 · 15:30 – 19:30<br>Domenica e festivi chiuso</p>
+   </div>
+   <div>
+    <h3>Acquista con fiducia</h3>
+    <ul><li>Reso entro 14 giorni</li><li>Garanzia 2 anni</li></ul>
+   </div>
+   <div>
+    <h3>Pagamenti</h3>
+    <div class="pay"><span>PayPal</span><span>Apple Pay</span><span>Google Pay</span><span>Satispay</span><span>Scalapay</span><span>Shop Pay</span><span>Visa</span><span>Mastercard</span></div>
+   </div>
+  </div>
+ </div>
+</footer>
+
+<div class="ov" id="ov" role="dialog" aria-modal="true" aria-labelledby="mt">
+ <div class="modal">
+  <button class="x" id="mx" aria-label="Chiudi">×</button>
+  <h3 id="mt"></h3>
+  <p class="sub" id="ms">Scegli la variante</p>
+  <div class="opts" id="mo"></div>
+  <button class="btn" id="mok">Aggiungi al carrello</button>
+ </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(function(){
+ var $=function(s){return document.querySelector(s)};
+ var nav=$('#nav'),bg=$('#burger');
+ bg.addEventListener('click',function(){var o=nav.classList.toggle('open');bg.setAttribute('aria-expanded',o)});
+ nav.addEventListener('click',function(){nav.classList.remove('open')});
+ var tr=$('#track');
+ function step(d){var c=tr.querySelector('.card');tr.scrollBy({left:d*(c.offsetWidth+24),behavior:'smooth'})}
+ $('#prev').onclick=function(){step(-1)};
+ $('#next').onclick=function(){step(1)};
+ tr.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)});
+ var n=0,ov=$('#ov'),mo=$('#mo'),sel='',cur='',tt;
+ function toast(t){var e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(tt);tt=setTimeout(function(){e.classList.remove('on')},2200)}
+ function close(){ov.classList.remove('on')}
+ document.querySelectorAll('.add').forEach(function(b){
+  b.addEventListener('click',function(){
+   var c=b.closest('.card'),o=c.dataset.opts?c.dataset.opts.split('|'):[];
+   cur=c.dataset.name;sel=o[0]||'';
+   $('#mt').textContent=cur;
+   $('#ms').textContent=o.length?'Scegli la variante':'Nessuna variante da scegliere';
+   mo.innerHTML='';
+   o.forEach(function(v,i){
+    var x=document.createElement('button');x.type='button';x.textContent=v;x.setAttribute('aria-pressed',i===0);
+    x.onclick=function(){sel=v;mo.querySelectorAll('button').forEach(function(y){y.setAttribute('aria-pressed',y===x)})};
+    mo.appendChild(x)});
+   ov.classList.add('on');
+  })});
+ $('#mok').onclick=function(){n++;$('#cnt').textContent=n;close();toast(cur+(sel?' · '+sel:'')+' aggiunto al carrello')};
+ $('#mx').onclick=close;
+ ov.addEventListener('click',function(e){if(e.target===ov)close()});
+ document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
+ $('#nlf').addEventListener('submit',function(e){e.preventDefault();e.target.reset();toast('Grazie, iscrizione ricevuta')});
+})();
+</script>
+</body>
+</html>
