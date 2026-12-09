@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guerra Lampadari — Lampade di design per ogni stanza</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@300;400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+/* Palette copied from neona.store (computed CSS): body #FDF8F6, ink #171210, rust #792102, grey #F8F3F1, line #DFD9D6 */
+:root{--bg:#FDF8F6;--ink:#171210;--rust:#792102;--grey:#F8F3F1;--line:#DFD9D6;--white:#fff;
+--sans:"Kumbh Sans","Arboria",system-ui,sans-serif;--serif:"Newsreader","Miller Headline",Georgia,serif;--hh:80px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:18px;line-height:1.56;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+ul{list-style:none}
+.container{max-width:76.25rem;margin:0 auto;padding:0 1.125rem}
+em.m,.m{font-family:var(--serif);font-style:italic;font-weight:400}
+.p-s{font-size:1rem;line-height:1;letter-spacing:-.01rem}
+.p-xs{font-size:.875rem;line-height:1;letter-spacing:-.02rem}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:13px;border:1px solid var(--ink);border-radius:999px;background:transparent;color:var(--ink);font-size:1rem;line-height:1rem;letter-spacing:-.01rem;padding:1.4378rem 2.5rem;transition:.2s linear;position:relative;overflow:hidden}
+.btn svg path{stroke:var(--ink);transition:.2s linear}
+.btn:hover{background:var(--ink);color:#fff}
+.btn:hover svg path{stroke:#fff}
+/* ---------- header ---------- */
+.hdr{position:sticky;top:0;z-index:60;background:var(--bg);box-shadow:0 1px 0 rgba(23,18,16,.07)}
+.hdr .row{height:var(--hh);display:grid;grid-template-columns:271px 1fr 271px;align-items:center}
+.logo{display:flex;align-items:center}
+.logo img{height:26px;width:auto}
+.hnav{display:flex;justify-content:center;gap:36px;height:100%}
+.hnav>li{display:flex;align-items:center;position:relative;height:100%}
+.hnav>li>a{display:flex;align-items:center;gap:12px;font-size:1rem;line-height:1rem;letter-spacing:-.01rem;transition:opacity .25s;height:100%}
+.hnav>li>a:hover{opacity:.55}
+.hnav svg.ic{width:26px;height:26px;flex:none}
+.hr{display:flex;align-items:center;justify-content:flex-end;gap:24px}
+.hr .contact{font-size:1rem;line-height:1;letter-spacing:-.01rem;text-align:right;transition:opacity .25s}
+.hr .contact:hover{opacity:.55}
+.hr .ico{width:24px;height:24px;position:relative;display:block}
+.cartn{position:absolute;top:0;right:-2px;width:12px;height:12px;border-radius:50%;background:var(--rust);color:#fff;font:600 8px/12px Arial,sans-serif;text-align:center}
+.drop{position:absolute;left:50%;top:100%;transform:translate(-50%,8px);min-width:300px;background:var(--bg);box-shadow:0 18px 40px rgba(23,18,16,.12);border-top:1px solid var(--line);padding:14px 26px 18px;opacity:0;visibility:hidden;transition:.25s}
+.hnav>li:hover .drop,.hnav>li:focus-within .drop{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.drop a{display:flex;justify-content:space-between;gap:24px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line);font-size:1rem;line-height:1;letter-spacing:-.01rem;white-space:nowrap}
+.drop li:last-child a{border-bottom:0}
+.drop .n{font-size:.6875rem;margin-right:12px;opacity:.7}
+.drop a span:last-child{opacity:.5;transition:.25s}
+.drop a:hover span:last-child{opacity:1;transform:translateX(3px)}
+.mburger{display:none}
+.mlist{display:none}
+/* ---------- hero ---------- */
+.hero{background:var(--grey)}
+.hero-asset{position:relative;height:0;padding-top:33.334%;overflow:hidden;background:#2a2320}
+.hero-asset .tri{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr 1fr}
+.hero-asset .tri img{width:100%;height:100%;object-fit:cover}
+.hero-asset::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(23,18,16,.66) 0%,rgba(23,18,16,.22) 40%,rgba(23,18,16,0) 62%)}
+.hero-asset .tri img:nth-child(1){object-position:50% 100%}
+.hero-asset .tri img:nth-child(2){object-position:50% 22%}
+.hero-asset .tri img:nth-child(3){object-position:50% 45%}
+.hero-txt{position:absolute;z-index:2;left:7%;top:50%;transform:translateY(-50%);color:#fff;display:flex;flex-direction:column;align-items:flex-start}
+.pill{display:inline-block;background:var(--rust);color:#fff;border-radius:999px;font-size:1.125rem;line-height:1;letter-spacing:-.01em;padding:.8em 1.3em;margin-bottom:22px}
+.pill .m{font-size:1.2em}
+.hero-h{font-family:var(--serif);font-weight:400;font-size:clamp(64px,7.3vw,108px);line-height:.9;letter-spacing:-.025em;font-optical-sizing:auto}
+.hero-h i{font-style:italic;display:block}
+.hero-sub{font-size:1.25rem;line-height:1.15;font-weight:500;margin:14px 0 0 4px;letter-spacing:-.02em}
+.hero-body{text-align:center;padding:4.25rem 1.25rem 5rem}
+.hero-body .sh{font-size:36px;line-height:1.2;letter-spacing:-.01em;max-width:896px;margin:0 auto}
+.sh .m{letter-spacing:-.06rem}
+.hero-body .btn{margin-top:2.375rem;padding:1.313rem 2.656rem;gap:.813rem}
+/* ---------- usp carousel ("testimonial") ---------- */
+.usp{padding:77px 0 33px}
+.usp .container{max-width:50.625rem}
+.usp .viewport{overflow:hidden}
+.usp .track{display:flex;transition:transform .7s cubic-bezier(.65,0,.2,1)}
+.usp .slide{flex:0 0 100%;text-align:center}
+.usp .top{display:flex;align-items:center;justify-content:center;gap:.563rem;padding:0 0 1.375rem;font-size:14px;line-height:1.08;letter-spacing:-.18px}
+.usp .top .m{font-size:1.25rem;letter-spacing:-.02em;padding-top:3px}
+.usp .bar{position:relative;height:1px;background:var(--line)}
+.usp .bar i{position:absolute;left:0;top:-.4px;height:2px;width:25%;background:var(--ink);transition:transform .7s cubic-bezier(.65,0,.2,1)}
+.usp .bot{padding:.875rem 0 0;font-size:14px;line-height:1.19;letter-spacing:-.02em}
+.usp .bot .viewport{max-width:100%}
+/* ---------- stacked sticky banners ---------- */
+.fc{padding:50px 0}
+.fc .par{position:sticky;top:0;background:var(--bg)}
+.fc .par>a{display:block}
+.fc .wrap{position:relative;aspect-ratio:2/1;overflow:hidden;background:#2a2320}
+.fc .wrap img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.fc .par>a:hover .wrap img{transform:scale(1.035)}
+.fc .wrap::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(23,18,16,.34) 0%,rgba(23,18,16,0) 46%)}
+.fc .cd{position:absolute;z-index:2;bottom:2.475rem;left:50%;transform:translateX(-50%);text-align:center;width:90%}
+.fc .ct{font-weight:400;font-size:68px;line-height:68px;letter-spacing:-1.08px;color:#fff;margin-bottom:1.90625rem}
+.fc .ct .m{font-size:1.04em}
+.fc .arr{display:inline-flex;align-items:center;justify-content:center;background:#fff;border:1px solid #fff;border-radius:999px;padding:1.44375rem 2.63125rem;transition:.2s linear}
+.fc .arr svg path{stroke:var(--ink);transition:.2s linear}
+.fc .par>a:hover .arr{background:var(--ink);border-color:var(--ink)}
+.fc .par>a:hover .arr svg path{stroke:#fff}
+.fc .sub{padding:1.25rem 1.125rem 1.375rem;text-align:center;background:var(--bg);font-size:1rem;line-height:1;letter-spacing:-.01rem}
+/* ---------- tabs + highlights ---------- */
+.ph{padding:31px 0 160px;position:relative}
+.tabs ul{display:flex;justify-content:center;gap:.938rem;margin-bottom:37px}
+.tabs li{cursor:pointer;padding:25.5px 36px;border:.05rem solid var(--line);border-radius:999px;font-size:.875rem;line-height:1;letter-spacing:-.008125rem;transition:border-color .25s;user-select:none;white-space:nowrap}
+.tabs li:hover{border-color:rgba(23,18,16,.55)}
+.tabs li.on{border-color:var(--ink)}
+.pw{display:none;grid-template-columns:repeat(2,1fr)}
+.pw.on{display:grid;animation:fade .6s ease}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.pi{position:relative;overflow:hidden;width:100%}
+.pi:nth-child(2n+1):last-child{grid-column:1/-1;max-width:50%;margin:0 auto}
+.pi .iw{position:relative;padding-top:111.113%;overflow:hidden;background:var(--grey)}
+.pi .iw img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hs{position:absolute;transform:translate(-50%,-50%);width:3.75rem;height:3rem;border-radius:62.438rem;background:rgba(248,243,241,.4);display:flex;align-items:center;justify-content:center;transition:.3s;z-index:1;backdrop-filter:blur(2px)}
+.hs .dot{width:1.75rem;height:1.25rem;border-radius:62.438rem;background:var(--grey);display:flex;align-items:center;justify-content:center;transition:.3s}
+.hs svg{width:14px;height:14px;opacity:.7;transition:.3s}
+.hs:hover{transform:translate(-50%,-50%) scale(1.12);background:rgba(248,243,241,.62)}
+.hs:hover .dot{background:#fff}
+.hs .tip{position:absolute;left:50%;bottom:calc(100% + 10px);transform:translate(-50%,6px);background:var(--bg);color:var(--ink);padding:11px 16px 12px;border-radius:14px;white-space:nowrap;opacity:0;pointer-events:none;transition:.25s;text-align:left;box-shadow:0 10px 30px rgba(23,18,16,.18)}
+.hs .tip b{display:block;font-weight:500;font-size:1rem;line-height:1.05;letter-spacing:-.01rem}
+.hs .tip small{display:block;font-size:.8125rem;line-height:1.2;opacity:.65;margin-top:4px}
+.hs:hover .tip,.hs:focus-visible .tip{opacity:1;transform:translate(-50%,0)}
+/* ---------- text + faq ---------- */
+.faq{padding:0 0 120px}
+.faq .container{max-width:75.625rem}
+.faq .row{display:flex;flex-wrap:wrap;justify-content:space-between;margin:0 -.625rem}
+.faq .cl,.faq .cr{flex:0 0 50%;max-width:50%;padding:0 .625rem}
+.faq .fh{max-width:32.25rem;font-size:2.5rem;line-height:1.1;letter-spacing:-.021em;font-weight:400}
+.faq .fhw{margin-bottom:3.6875rem}
+.faq .ft{max-width:36.25rem;font-size:14px;line-height:1.19;letter-spacing:-.02em}
+.faq .ft p+p{margin-top:.2em}
+.faq .fr{display:flex;margin:0 -.625rem}
+.faq .fcol{flex:1 1 0;padding:0 .625rem}
+.fi{border-top:.063rem solid var(--line);padding:1.625rem 0}
+.fcol .fi:last-child{border-bottom:.063rem solid var(--line)}
+.fi .q{cursor:pointer;display:flex;align-items:center;justify-content:space-between;width:100%;text-align:left}
+.fi .q .w{display:flex;align-items:center}
+.fi .num{font-size:.6875rem;line-height:1;margin-right:1.75rem;opacity:.7}
+.fi h2{font-weight:400;font-size:1.25rem;line-height:1.08;letter-spacing:-.042em;max-width:20.188rem}
+.fi .ic{display:flex;flex:none;margin-left:12px}
+.fi .ic svg{transition:transform .3s}
+.fi.open .ic svg{transform:rotate(45deg)}
+.fi .a{max-height:0;overflow:hidden;transition:max-height .4s}
+.fi .at{padding:.625rem 0 0 2.3125rem;font-size:14px;line-height:1.3;letter-spacing:-.01em;max-width:30rem}
+/* ---------- footer ---------- */
+.ft-sec{background:var(--rust);color:var(--bg)}
+.ft-sec .container{padding-top:4.2rem;padding-bottom:2.4rem}
+.fgroups{display:grid;grid-template-columns:repeat(6,1fr);gap:0 1rem;padding:0 0 3rem}
+.fgroups a,.facc a{display:block;font-size:14px;line-height:14px;letter-spacing:-.32px;padding:5.2px 0;transition:opacity .25s;width:max-content;max-width:100%}
+.fgroups a:hover,.facc a:hover{opacity:.6}
+.fgroups p{font-size:12px;opacity:.65;letter-spacing:.02em;text-transform:uppercase;padding:0 0 6px}
+.facc{display:grid;grid-template-columns:1fr 1fr;gap:0 2.4rem;border-top:0}
+.facc .it{border-top:0}
+.facc button{display:flex;justify-content:space-between;align-items:center;width:100%;padding:1.3rem 0;font-size:14px;letter-spacing:-.32px;color:var(--bg)}
+.facc .it .l{max-height:0;overflow:hidden;transition:max-height .4s}
+.facc .it.open .l{padding-bottom:1rem}
+.facc .it svg{transition:transform .3s}
+.facc .it.open svg{transform:rotate(45deg)}
+.fbot{padding-top:3rem}
+.fbot small{display:block;font-size:12px;opacity:.85;letter-spacing:-.01em}
+.fpay{font-size:12px;opacity:.65;letter-spacing:-.01em;padding-top:1.4rem;line-height:1.5}
+.flogo{display:block;width:min(36vw,520px);margin-top:1.4rem;filter:brightness(0) invert(1) sepia(.06)}
+/* chat button */
+.chat{position:fixed;right:20px;bottom:20px;width:40px;height:40px;border-radius:50%;background:var(--rust);display:flex;align-items:center;justify-content:center;z-index:70;box-shadow:0 4px 14px rgba(23,18,16,.25);transition:transform .25s}
+.chat:hover{transform:scale(1.08)}
+/* mobile drawer */
+.drawer{position:fixed;inset:0;z-index:100;visibility:hidden}
+.drawer .ov{position:absolute;inset:0;background:rgba(23,18,16,.7);opacity:0;transition:.35s}
+.drawer .pn{position:absolute;left:0;top:0;bottom:0;width:86%;max-width:380px;background:var(--bg);transform:translateX(-100%);transition:transform .4s cubic-bezier(.6,0,.2,1);padding:18px 20px;overflow:auto}
+.drawer.open{visibility:visible}.drawer.open .ov{opacity:1}.drawer.open .pn{transform:none}
+.drawer .x{display:block;margin:0 0 22px}
+.drawer li a{display:flex;justify-content:space-between;padding:17px 0;border-bottom:1px solid var(--line);font-size:1.125rem;line-height:1.1;letter-spacing:-.02em}
+.drawer .gh{font-size:.6875rem;letter-spacing:.04em;text-transform:uppercase;opacity:.55;padding:22px 0 4px}
+/* ====================== tablet ====================== */
+@media(max-width:1100px){.hdr .row{grid-template-columns:200px 1fr 220px}.hnav{gap:22px}.hnav svg.ic{display:none}.fc .ct{font-size:54px;line-height:54px}}
+@media(max-width:1023px){.hero-asset{padding-top:60%}.hero-asset .tri{grid-template-columns:1fr 1fr}.hero-asset .tri img:nth-child(3){display:none}}
+/* ====================== mobile ====================== */
+@media(max-width:749px){
+ :root{--hh:56px}
+ body{font-size:16px}
+ .container{padding:0 1rem}
+ .hdr .row{display:flex;justify-content:flex-start;gap:0;padding:0}
+ .mburger{display:flex;width:18px;margin-right:12px}
+ .hnav,.hr .contact,.hr .srch{display:none}
+ .hr{margin-left:auto}
+ .logo img{height:16px}
+ .mlist{display:block;padding:4px 0 12px;overflow:hidden}
+ .mlist ul{display:flex;gap:20px;overflow-x:auto;scrollbar-width:none;padding:0 0 0 0;scroll-snap-type:x proximity}
+ .mlist ul::-webkit-scrollbar{display:none}
+ .mlist li{flex:0 0 calc(34.4828% - 13.7931px);scroll-snap-align:start}
+ .mlist .pw2{position:relative;border-radius:62.438rem;margin-bottom:.6875rem;overflow:hidden;padding-top:74.2%;background:var(--grey)}
+ .mlist .pw2 img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+ .mlist .t{font-size:12px;line-height:1;letter-spacing:-.02em;text-align:center}
+ .btn{padding:1rem 1.5rem}
+ .hero-asset{padding-top:106.3%}
+ .hero-asset .tri{grid-template-columns:1fr}.hero-asset .tri img:nth-child(n+2){display:none}
+ .hero-asset::after{background:linear-gradient(180deg,rgba(23,18,16,.55) 0%,rgba(23,18,16,.12) 42%,rgba(23,18,16,0) 60%)}
+ .hero-txt{left:0;right:0;top:0;transform:none;align-items:center;text-align:center;padding:16px 16px 0}
+ .hero-h{font-size:48px;line-height:.95;order:1}
+ .hero-h i{display:inline}
+ .hero-sub{order:2;margin:10px 0 0;font-size:1.25rem;max-width:none;font-weight:400}
+ .hero-sub b{font-weight:400}
+ .pill{order:3;position:absolute;top:calc(100vw * 1.063 - 70px);margin:0;font-size:.9375rem;padding:.75em 1.2em;left:50%;transform:translateX(-50%);white-space:nowrap}
+ .hero-body{padding:2.375rem 1.25rem 2.5rem}
+ .hero-body .sh{font-size:1.25rem;line-height:1.2;letter-spacing:-.025rem;max-width:82%}
+ .hero-body .btn{margin-top:2.125rem;line-height:0;letter-spacing:-.0375rem;font-size:.875rem;padding:10px 22px;gap:22px;min-height:48px}
+ .usp{padding:30px 0 0}
+ .usp .top{padding:.5rem 0 1rem;gap:.5rem}
+ .usp .top .m{font-size:1.063rem}
+ .usp .bot{max-width:17.188rem;margin:-.188rem auto 0;padding:.98rem 0}
+ .usp .bar{top:0}
+ .fc{padding:50px 0}
+ .fc .wrap{aspect-ratio:390/581}
+ .fc .cd{bottom:1.1875rem}
+ .fc .ct{font-size:39px;line-height:39px;margin-bottom:.8125rem}
+ .fc .arr{padding:.0625rem 1.3375rem;min-height:48px}
+ .fc .sub{max-width:20.063rem;margin:0 auto;padding:1.25rem 0;line-height:1.0625rem;font-size:14px;letter-spacing:-.14px}
+ .ph{padding:31px 0 90px}
+ .tabs{overflow:auto;white-space:nowrap}.tabs::-webkit-scrollbar{display:none}
+ .tabs ul{justify-content:flex-start;gap:.563rem;padding:0 1rem .625rem;margin-bottom:6px;width:max-content}
+ .tabs li{padding:1rem 1.5rem}
+ .pw{grid-template-columns:1fr}
+ .pi:nth-child(2n+1):last-child{max-width:100%}
+ .pi .iw{padding-top:116.4%}
+ .hs{width:3.625rem;height:2.5rem}
+ .faq .cl,.faq .cr{flex:0 0 100%;max-width:100%;padding:0}
+ .faq .row{margin:0}
+ .faq .fh{font-size:1.75rem;line-height:1.2;letter-spacing:-.01em;margin-bottom:1.25rem}
+ .faq .fhw{margin-bottom:2.063rem}
+ .faq .fr{flex-direction:column;margin:0}
+ .faq .fcol{padding:0;display:block}
+ .fi h2{font-size:1.125rem;max-width:18.75rem}
+ .fi .q{align-items:flex-start}.fi .q .w{align-items:flex-start}
+ .fi .num{margin-right:.75rem;margin-top:.375rem}.fi .ic{margin-top:.188rem}
+ .fi .at{padding-left:1.0625rem}
+ .fgroups{grid-template-columns:1fr 1fr;row-gap:1.4rem;padding-bottom:2rem}
+ .facc{grid-template-columns:1fr}
+ .flogo{width:78%;margin-top:2rem}
+ .ft-sec .container{padding-top:2.4rem}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<!-- ================= HEADER ================= -->
+<header class="hdr" id="hdr">
+ <div class="container"><div class="row">
+  <div class="logo">
+   <button class="mburger" id="burger" aria-label="Menu"><svg width="18" height="8" viewBox="0 0 18 8" fill="none"><path d="M1 1H17" stroke="#171210" stroke-linecap="round"/><path d="M1 7H17" stroke="#171210" stroke-linecap="round"/></svg></button>
+   <a href="#top"><img src="https://guerralampadari.it/cdn/shop/files/logo_guerra.png?v=1715360779&width=600" alt="Guerra Lampadari"></a>
+  </div>
+  <ul class="hnav">
+   <li><a href="https://guerralampadari.it/collections/lampade-a-sospensione"><svg class="ic" viewBox="0 0 26 26" fill="none" stroke="#171210" stroke-width="1"><path d="M13 2v11"/><path d="M3 15c3-3 17-3 20 0-3 3-17 3-20 0z" fill="#E6DDD6"/></svg>Interni</a>
+    <ul class="drop"><li><a href="https://guerralampadari.it/collections/lampade-a-sospensione"><span><i class="n">1</i>Sospensioni</span><span>→</span></a></li><li><a href="https://guerralampadari.it/collections/lampade-da-parete"><span><i class="n">2</i>Applique</span><span>→</span></a></li><li><a href="https://guerralampadari.it/collections/lampade-a-soffitto"><span><i class="n">3</i>Soffitto</span><span>→</span></a></li><li><a href="https://guerralampadari.it/collections/binari-e-sistemi"><span><i class="n">4</i>Binari e sistemi</span><span>→</span></a></li><li><a href="https://guerralampadari.it/collections/lampade-da-terra"><span><i class="n">5</i>Lampade da terra</span><span>→</span></a></li><li><a href="https://guerralampadari.it/collections/lampade-da-tavolo"><span><i class="n">6</i>Lampade da tavolo</span><span>→</span></a></li></ul></li>
+   <li><a href="https://guerralampadari.it/collections/tutte-le-lampade-da-esterno"><svg class="ic" viewBox="0 0 26 26" fill="none" stroke="#171210" stroke-width="1"><path d="M10 4h6M11 4v-1.5h4V4"/><rect x="8.5" y="4" width="9" height="18" rx="1.5" fill="#E6DDD6"/><path d="M13 7v12" stroke="#fff" stroke-width="2"/></svg>Esterni</a>
+    <ul class="drop"><li><a href="https://guerralampadari.it/collections/lampade-da-parete-da-esterno"><span><i class="n">1</i>Applique da esterno</span><span>→</span></a></li><li><a href="https://guerralampadari.it/collections/lampade-da-terra-da-esterno"><span><i class="n">2</i>Lampade da terra</span><span>→</span></a></li><li><a href="https://guerralampadari.it/collections/paletti-da-giardino"><span><i class="n">3</i>Paletti da giardino</span><span>→</span></a></li><li><a href="https://guerralampadari.it/collections/lampade-da-soffitto-da-esterno"><span><i class="n">4</i>Soffitto da esterno</span><span>→</span></a></li></ul></li>
+   <li><a href="https://guerralampadari.it/collections/best-seller"><svg class="ic" viewBox="0 0 26 26"><rect x="5" y="9" width="16" height="9" rx="1.5" fill="#171210"/></svg>Best seller</a></li>
+   <li><a href="#showroom-info" data-scroll="faq"><svg class="ic" viewBox="0 0 26 26" fill="none" stroke="#171210" stroke-width="1"><path d="M13 2v9"/><path d="M5 20c0-6 3-9 8-9s8 3 8 9z" fill="#E6DDD6"/><path d="M9 23h8"/></svg>Showroom</a></li>
+  </ul>
+  <div class="hr">
+   <a class="contact" href="https://guerralampadari.it/pages/contact">Aiuto &amp; Contatti</a>
+   <a class="ico srch" href="https://guerralampadari.it/search" aria-label="Cerca"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#171210" stroke-width="1.2"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5" stroke-linecap="round"/></svg></a>
+   <a class="ico" href="https://guerralampadari.it/cart" aria-label="Carrello"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#171210" stroke-width="1.2"><path d="M4 8h16l-1.2 12H5.2L4 8z" stroke-linejoin="round"/><path d="M8.5 8V6.5a3.5 3.5 0 017 0V8"/></svg><span class="cartn">0</span></a>
+  </div>
+ </div></div>
+</header>
+<nav class="drawer" id="drawer" aria-label="Menu"><div class="ov" id="dov"></div><div class="pn">
+ <button class="x" id="dx" aria-label="Chiudi"><svg width="20" height="20" viewBox="0 0 20 20" stroke="#171210" stroke-width="1.2" stroke-linecap="round"><path d="M4 4l12 12M16 4L4 16"/></svg></button>
+ <ul>
+  <li class="gh">Interni</li>
+  <li><a href="https://guerralampadari.it/collections/lampade-a-sospensione">Sospensioni <span>→</span></a></li>
+  <li><a href="https://guerralampadari.it/collections/lampade-da-parete">Applique <span>→</span></a></li>
+  <li><a href="https://guerralampadari.it/collections/lampade-a-soffitto">Soffitto <span>→</span></a></li>
+  <li><a href="https://guerralampadari.it/collections/binari-e-sistemi">Binari e sistemi <span>→</span></a></li>
+  <li class="gh">Esterni</li>
+  <li><a href="https://guerralampadari.it/collections/tutte-le-lampade-da-esterno">Tutte le lampade da esterno <span>→</span></a></li>
+  <li class="gh">In evidenza</li>
+  <li><a href="https://guerralampadari.it/collections/best-seller">Best seller <span>→</span></a></li>
+  <li><a href="https://guerralampadari.it/pages/contact">Aiuto &amp; Contatti <span>→</span></a></li>
+ </ul>
+</div></nav>
+<span id="top"></span>
+
+<!-- ================= MOBILE COLLECTION LIST ================= -->
+<section class="mlist"><ul>
+ <li><a href="https://guerralampadari.it/collections/best-seller"><div class="pw2"><img src="https://cdn.shopify.com/s/files/1/0826/8165/9734/files/GL1899_GL18005_GL18007_62992b51-d9b1-4a96-9f06-d4da3bc58b72.jpg?width=400" alt=""></div><div class="t">Best seller</div></a></li>
+ <li><a href="https://guerralampadari.it/collections/lampade-a-sospensione"><div class="pw2"><img src="https://cdn.shopify.com/s/files/1/0826/8165/9734/files/EE8BF3FE-4E3A-42D7-90F9-5202F9EDF979.jpg?width=400" alt=""></div><div class="t">Sospensioni</div></a></li>
+ <li><a href="https://guerralampadari.it/collections/lampade-da-parete"><div class="pw2"><img src="https://cdn.shopify.com/s/files/1/0826/8165/9734/files/da5188e1-da99-44e7-8ab8-3a5bf9e2ab5b.jpg?width=400" alt=""></div><div class="t">Applique</div></a></li>
+ <li><a href="https://guerralampadari.it/collections/binari-e-sistemi"><div class="pw2"><img src="https://guerralampadari.it/cdn/shop/files/IMG_4759.png?width=400" alt=""></div><div class="t">Binari e sistemi</div></a></li>
+ <li><a href="https://guerralampadari.it/collections/tutte-le-lampade-da-esterno"><div class="pw2"><img src="https://cdn.shopify.com/s/files/1/0826/8165/9734/files/GL_801_802_803_822_risultato_01a9b334-1424-4184-aeed-38ba20660c07.png?width=400" alt=""></div><div class="t">Esterni</div></a></li>
+ <li><a href="https://guerralampadari.it/collections/lampade-a-soffitto"><div class="pw2"><img src="https://cdn.shopify.com/s/files/1/0826/8165/9734/files/image7.jpg?width=400" alt=""></div><div class="t">Soffitto</div></a></li>
+</ul></section>
+
+<main>
+<!-- ================= HERO / SLIDESHOW ================= -->
+<section class="hero">
+ <div class="hero-asset">
+  <a class="tri" href="https://guerralampadari.it/collections/best-seller" aria-label="Scopri i best seller">
+   <img src="https://guerralampadari.it/cdn/shop/files/LSP6608-crop.jpg?width=1000" alt="Sospensione Angel su tavolo rotondo">
+   <img src="https://cdn.shopify.com/s/files/1/0826/8165/9734/files/6B98F936-F88F-4483-B795-F158B6561ABF.jpg?width=1000" alt="Sospensioni Flower in vetro soffiato">
+   <img src="https://cdn.shopify.com/s/files/1/0826/8165/9734/files/bcd462a1-4c40-4c9d-a952-f5b6e71565a7.jpg?width=1000" alt="Sospensioni Bola vicino alla finestra">
+  </a>
+  <div class="hero-txt">
+   <div class="pill">★ 4,9 su <span class="m">265 recensioni</span></div>
+   <h1 class="hero-h">Luce che <i>fa casa</i></h1>
+   <p class="hero-sub">Dallo showroom di Gaggio di Marcon</p>
+  </div>
+ </div>
+ <div class="hero-body">
+  <p class="sh rv"><span class="m">Sospensioni</span> in vetro soffiato, <span class="m">applique</span> essenziali, <span class="m">binari</span> flessibili — lampade che danno carattere a ogni stanza.</p>
+  <a class="btn rv" href="https://guerralampadari.it/collections/best-seller">Scopri i best seller <svg width="15" height="9" viewBox="0 0 17 9" fill="none"><path d="M0 4.27H16M16 4.27L12.3 .5M16 4.27L12.3 8" stroke="#171210" stroke-width=".9" stroke-linecap="round"/></svg></a>
+ </div>
+</section>
+
+<!-- ================= USP CAROUSEL ================= -->
+<section class="usp"><div class="container">
+ <div class="viewport"><div class="track" id="uTop">
+  <div class="slide"><div class="top"><span class="m">4,9 ★</span> su 265 recensioni</div></div>
+  <div class="slide"><div class="top"><span class="m">Showroom</span> a Gaggio di Marcon</div></div>
+  <div class="slide"><div class="top"><span class="m">Reso</span> entro 14 giorni</div></div>
+  <div class="slide"><div class="top"><span class="m">Garanzia</span> 2 anni</div></div>
+ </div></div>
+ <div class="bar"><i id="uBar"></i></div>
+ <div class="bot"><div class="viewport"><div class="track" id="uBot">
+  <div class="slide">Media dei nostri sei best seller, da clienti reali.</div>
+  <div class="slide">Vieni a vedere le lampade accese: ingresso libero, anche solo per una consulenza.</div>
+  <div class="slide">Hai cambiato idea? Puoi restituire il tuo ordine entro 14 giorni.</div>
+  <div class="slide">E se preferisci, paghi in 4 rate senza interessi con HeyLight.</div>
+ </div></div></div>
+</div></section>
+
+<!-- ================= STICKY STACKED CATEGORY BANNERS ================= -->
+<section class="fc" id="cats">
+ <div class="par"><a href="https://guerralampadari.it/collections/lampade-a-sospensione"><div class="wrap"><img src="https://cdn.shopify.com/s/files/1/0826/8165/9734/files/f4fb8749-42b5-4193-a7fe-3a0c07d964a9.jpg?width=1800" alt="Sospensioni sopra il tavolo da pranzo" style="object-position:50% 22%"><div class="cd"><h2 class="ct"><em class="m">Sospen</em>sioni</h2><span class="arr"><svg width="17" height="9" viewBox="0 0 17 9" fill="none"><path d="M0 4.27H16M16 4.27L12.3 .5M16 4.27L12.3 8" stroke="#171210" stroke-width=".9" stroke-linecap="round"/></svg></span></div></div><p class="sub">Luce diffusa sopra tavolo, isola e zona living, in vetro soffiato e metallo.</p></a></div>
+ <div class="par"><a href="https://guerralampadari.it/collections/lampade-da-parete"><div class="wrap"><img src="https://cdn.shopify.com/s/files/1/0826/8165/9734/files/rigaambientata.png?width=1800" alt="Applique Riga sopra il divano" style="object-position:50% 38%"><div class="cd"><h2 class="ct"><em class="m">Appli</em>que</h2><span class="arr"><svg width="17" height="9" viewBox="0 0 17 9" fill="none"><path d="M0 4.27H16M16 4.27L12.3 .5M16 4.27L12.3 8" stroke="#171210" stroke-width=".9" stroke-linecap="round"/></svg></span></div></div><p class="sub">Luce morbida a parete: per corridoi, divani e testiere del letto.</p></a></div>
+ <div class="par"><a href="https://guerralampadari.it/collections/lampade-a-soffitto"><div class="wrap"><img src="https://guerralampadari.it/cdn/shop/articles/img-1784304869576.jpg?width=1800" alt="Lampada a soffitto sopra il tavolo" style="object-position:50% 30%"><div class="cd"><h2 class="ct"><em class="m">Soffit</em>to</h2><span class="arr"><svg width="17" height="9" viewBox="0 0 17 9" fill="none"><path d="M0 4.27H16M16 4.27L12.3 .5M16 4.27L12.3 8" stroke="#171210" stroke-width=".9" stroke-linecap="round"/></svg></span></div></div><p class="sub">Luce uniforme dall'alto, dall'ingresso alla zona pranzo.</p></a></div>
+ <div class="par"><a href="https://guerralampadari.it/collections/binari-e-sistemi"><div class="wrap"><img src="https://guerralampadari.it/cdn/shop/files/IMG_4759.png?width=1800" alt="Faretti su binario" style="object-position:50% 40%"><div class="cd"><h2 class="ct"><em class="m">Binari</em> e sistemi</h2><span class="arr"><svg width="17" height="9" viewBox="0 0 17 9" fill="none"><path d="M0 4.27H16M16 4.27L12.3 .5M16 4.27L12.3 8" stroke="#171210" stroke-width=".9" stroke-linecap="round"/></svg></span></div></div><p class="sub">Faretti e profili da orientare: luce puntuale, configurazione libera.</p></a></div>
+ <div class="par"><a href="https://guerralampadari.it/collections/tutte-le-lampade-da-esterno"><div class="wrap"><img src="https://cdn.shopify.com/s/files/1/0826/8165/9734/files/galliogloria_gmail.com1.jpg?width=1800" alt="Applique Olly su un patio" style="object-position:50% 30%"><div class="cd"><h2 class="ct"><em class="m">Ester</em>ni</h2><span class="arr"><svg width="17" height="9" viewBox="0 0 17 9" fill="none"><path d="M0 4.27H16M16 4.27L12.3 .5M16 4.27L12.3 8" stroke="#171210" stroke-width=".9" stroke-linecap="round"/></svg></span></div></div><p class="sub">Applique e lampade per giardino, ingresso e terrazzo.</p></a></div>
+ <div class="par"><a href="https://guerralampadari.it/collections/sospensioni-in-vetro"><div class="wrap"><img src="https://cdn.shopify.com/s/files/1/0826/8165/9734/files/EE8BF3FE-4E3A-42D7-90F9-5202F9EDF979.jpg?width=1800" alt="Sospensione Flower in vetro soffiato" style="object-position:50% 58%"><div class="cd"><h2 class="ct"><em class="m">Vetro</em> soffiato</h2><span class="arr"><svg width="17" height="9" viewBox="0 0 17 9" fill="none"><path d="M0 4.27H16M16 4.27L12.3 .5M16 4.27L12.3 8" stroke="#171210" stroke-width=".9" stroke-linecap="round"/></svg></span></div></div><p class="sub">Flower, Bola, Angel: sfere e gocce di vetro soffiato per tavoli e doppie altezze.</p></a></div>
+</section>
+
+<!-- ================= TABS + SHOPPABLE ROOMS ================= -->
+<section class="ph" id="rooms">
+ <div class="tabs"><ul id="tabs"><li class="on" data-t="0">Soggiorno</li><li data-t="1">Camera da letto</li><li data-t="2">Cucina</li><li data-t="3">Esterni</li></ul></div>
+ <div class="pw on" data-p="0">
+  <div class="pi"><div class="iw"><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0826/8165/9734/files/9f99b696-f431-4b4b-9764-f98e0440bc81.jpg?width=1400" alt="Applique Riga in soggiorno"><a class="hs" style="left:50%;top:41%" href="https://guerralampadari.it/products/applique-riga-bianco"><span class="dot"><svg viewBox="0 0 14 14" stroke="#171210" stroke-width="1.2" stroke-linecap="round"><path d="M7 2v10M2 7h10"/></svg></span><span class="tip"><b>Riga</b><small>Applique · da €37,00 · ★ 4,9 (85)</small></span></a></div></div>
+  <div class="pi"><div class="iw"><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0826/8165/9734/files/b9f78b79-9277-451a-a2be-8e6d5df5207b.jpg?width=1400" alt="Sospensioni Flower Trasparente sopra il tavolo"><a class="hs" style="left:50%;top:30%" href="https://guerralampadari.it/products/sospensione-flower-trasparente"><span class="dot"><svg viewBox="0 0 14 14" stroke="#171210" stroke-width="1.2" stroke-linecap="round"><path d="M7 2v10M2 7h10"/></svg></span><span class="tip"><b>Flower Trasparente</b><small>Sospensione · da €86,00 · ★ 5,0 (44)</small></span></a></div></div>
+  <div class="pi"><div class="iw"><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0826/8165/9734/files/GL1899_GL18005_GL18007_62992b51-d9b1-4a96-9f06-d4da3bc58b72.jpg?width=1400" alt="Sospensioni Bola"><a class="hs" style="left:50%;top:60%" href="https://guerralampadari.it/products/sospensione-bola"><span class="dot"><svg viewBox="0 0 14 14" stroke="#171210" stroke-width="1.2" stroke-linecap="round"><path d="M7 2v10M2 7h10"/></svg></span><span class="tip"><b>Bola</b><small>Sospensione · da €58,00 · ★ 5,0 (80)</small></span></a></div></div>
+ </div>
+ <div class="pw" data-p="1">
+  <div class="pi"><div class="iw"><img loading="lazy" src="https://guerralampadari.it/cdn/shop/articles/img-1784875406852_9d84897e-1a38-4f42-a485-fd9f8467f32c.jpg?width=1400" alt="Camera da letto con sospensione sopra il comodino"><a class="hs" style="left:50%;top:44%" href="https://guerralampadari.it/collections/lampadario-camera-da-letto"><span class="dot"><svg viewBox="0 0 14 14" stroke="#171210" stroke-width="1.2" stroke-linecap="round"><path d="M7 2v10M2 7h10"/></svg></span><span class="tip"><b>Luce per la camera</b><small>Scopri la selezione</small></span></a></div></div>
+  <div class="pi"><div class="iw"><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0826/8165/9734/files/vale.carotta_gmail.com.jpg?width=1400" alt="Sospensione Bola su parete verde"><a class="hs" style="left:60%;top:41%" href="https://guerralampadari.it/products/sospensione-bola"><span class="dot"><svg viewBox="0 0 14 14" stroke="#171210" stroke-width="1.2" stroke-linecap="round"><path d="M7 2v10M2 7h10"/></svg></span><span class="tip"><b>Bola</b><small>Sospensione · da €58,00 · ★ 5,0 (80)</small></span></a></div></div>
+  <div class="pi"><div class="iw"><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0826/8165/9734/files/da5188e1-da99-44e7-8ab8-3a5bf9e2ab5b.jpg?width=1400" alt="Applique Riga in quattro misure"><a class="hs" style="left:50%;top:50%" href="https://guerralampadari.it/products/applique-riga-bianco"><span class="dot"><svg viewBox="0 0 14 14" stroke="#171210" stroke-width="1.2" stroke-linecap="round"><path d="M7 2v10M2 7h10"/></svg></span><span class="tip"><b>Riga</b><small>Applique · 24 · 41 · 61 · 83 cm</small></span></a></div></div>
+ </div>
+ <div class="pw" data-p="2">
+  <div class="pi"><div class="iw"><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0826/8165/9734/files/22bd478e-b52e-4cdb-a34f-eac349320fa6.jpg?width=1400" alt="Cucina con sospensioni sopra il tavolo"><a class="hs" style="left:50%;top:40%" href="https://guerralampadari.it/collections/lampadari-cucina"><span class="dot"><svg viewBox="0 0 14 14" stroke="#171210" stroke-width="1.2" stroke-linecap="round"><path d="M7 2v10M2 7h10"/></svg></span><span class="tip"><b>Luce per la cucina</b><small>Scopri la selezione</small></span></a></div></div>
+  <div class="pi"><div class="iw"><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0826/8165/9734/files/1000093268_bb228ab3-2d0c-4272-a839-b7dad5234bd6.jpg?width=1400" alt="Cucina con luci su binario"><a class="hs" style="left:48%;top:24%" href="https://guerralampadari.it/collections/binari-e-sistemi"><span class="dot"><svg viewBox="0 0 14 14" stroke="#171210" stroke-width="1.2" stroke-linecap="round"><path d="M7 2v10M2 7h10"/></svg></span><span class="tip"><b>Binari e sistemi</b><small>Luce puntuale, orientabile</small></span></a></div></div>
+  <div class="pi"><div class="iw"><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0826/8165/9734/files/f52ccbb3-695b-440d-9cac-575be486df32.jpg?width=1400" alt="Sospensioni Flower sopra la scala"><a class="hs" style="left:60%;top:52%" href="https://guerralampadari.it/products/sospensione-flower"><span class="dot"><svg viewBox="0 0 14 14" stroke="#171210" stroke-width="1.2" stroke-linecap="round"><path d="M7 2v10M2 7h10"/></svg></span><span class="tip"><b>Flower Metal</b><small>Sospensione · da €86,00 · ★ 4,9 (17)</small></span></a></div></div>
+ </div>
+ <div class="pw" data-p="3">
+  <div class="pi"><div class="iw"><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0826/8165/9734/files/81_48857bd8-4d38-4783-bf74-840d0179d5e1.jpg?width=1400" alt="Casa illuminata di sera con applique da esterno"><a class="hs" style="left:48%;top:48%" href="https://guerralampadari.it/products/applique-cubetto-olly-bianco"><span class="dot"><svg viewBox="0 0 14 14" stroke="#171210" stroke-width="1.2" stroke-linecap="round"><path d="M7 2v10M2 7h10"/></svg></span><span class="tip"><b>Olly</b><small>Applique · da €32,00 · ★ 4,8 (16)</small></span></a></div></div>
+  <div class="pi"><div class="iw"><img loading="lazy" src="https://guerralampadari.it/cdn/shop/files/f913cc64-7c64-40ff-a91a-e569e8e0d324_42536bd6-5727-4e6d-bc3e-68fd92ee03cd.jpg?width=1400" alt="Facciata con luci da esterno la sera"><a class="hs" style="left:45%;top:47%" href="https://guerralampadari.it/collections/tutte-le-lampade-da-esterno"><span class="dot"><svg viewBox="0 0 14 14" stroke="#171210" stroke-width="1.2" stroke-linecap="round"><path d="M7 2v10M2 7h10"/></svg></span><span class="tip"><b>Lampade da esterno</b><small>Scopri la selezione</small></span></a></div></div>
+  <div class="pi"><div class="iw"><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0826/8165/9734/files/GL_801_802_803_822_risultato_01a9b334-1424-4184-aeed-38ba20660c07.png?width=1400" alt="Applique Olly bianca" style="object-position:50% 50%"><a class="hs" style="left:50%;top:50%" href="https://guerralampadari.it/products/applique-cubetto-olly-bianco"><span class="dot"><svg viewBox="0 0 14 14" stroke="#171210" stroke-width="1.2" stroke-linecap="round"><path d="M7 2v10M2 7h10"/></svg></span><span class="tip"><b>Olly</b><small>Applique · 6 W · 12 W</small></span></a></div></div>
+ </div>
+</section>
+
+<!-- ================= TEXT + FAQ ================= -->
+<section class="faq" id="faq"><div class="container">
+ <div class="row fhw">
+  <div class="cl"><h1 class="fh rv">Lampade di design: la luce giusta per ogni stanza</h1></div>
+  <div class="cr"><div class="ft rv"><p>Le lampade Guerra sono qualcosa di più di semplici fonti di luce: sospensioni in vetro soffiato, applique essenziali, sistemi a binario e lampade da esterno che danno carattere agli spazi, di giorno e di sera.</p><p>Che tu stia arredando un soggiorno, una cucina o una camera da letto, trovi la lampada giusta nel catalogo online, oppure vieni a vederle accese nello showroom di Gaggio di Marcon (VE).</p></div></div>
+ </div>
+ <div class="fr" id="faqs">
+  <div class="fcol">
+   <div class="fi"><button class="q"><span class="w"><span class="num">1</span><h2>Il ruolo della luce nella casa di oggi</h2></span><span class="ic"><svg width="12" height="12" viewBox="0 0 12 12" stroke="#171210" stroke-width=".8"><path d="M6 0v12M0 6h12"/></svg></span></button><div class="a"><p class="at">Una buona illuminazione non serve solo a vedere: definisce gli ambienti, scalda i materiali e cambia il modo in cui si vive una stanza. Una sospensione sopra il tavolo, un'applique accanto al divano e una luce d'accento sono spesso più efficaci di un'unica lampada centrale.</p></div></div>
+   <div class="fi"><button class="q"><span class="w"><span class="num">2</span><h2>Estetica e funzione in un'unica lampada</h2></span><span class="ic"><svg width="12" height="12" viewBox="0 0 12 12" stroke="#171210" stroke-width=".8"><path d="M6 0v12M0 6h12"/></svg></span></button><div class="a"><p class="at">Il vetro soffiato di Flower, Bola e Angel diffonde una luce morbida; le applique Riga, Box e Olly modellano le pareti con fasci di luce netti. Ogni scheda prodotto indica misure, colori e potenza, così scegli con tutti i dati davanti.</p></div></div>
+   <div class="fi"><button class="q"><span class="w"><span class="num">3</span><h2>La nostra collezione in sintesi</h2></span><span class="ic"><svg width="12" height="12" viewBox="0 0 12 12" stroke="#171210" stroke-width=".8"><path d="M6 0v12M0 6h12"/></svg></span></button><div class="a"><p class="at">Sospensioni, applique, lampade a soffitto, binari e sistemi, lampade da terra e da tavolo, e una selezione di lampade da esterno. I best seller sono Bola, Flower, Riga, Box e Olly.</p></div></div>
+   <div class="fi"><button class="q"><span class="w"><span class="num">4</span><h2>Perché scegliere Guerra Lampadari</h2></span><span class="ic"><svg width="12" height="12" viewBox="0 0 12 12" stroke="#171210" stroke-width=".8"><path d="M6 0v12M0 6h12"/></svg></span></button><div class="a"><p class="at">Uno showroom a Gaggio di Marcon (VE) dove vedere le lampade accese, reso entro 14 giorni, garanzia di 2 anni e la possibilità di pagare in 4 rate senza interessi con HeyLight.</p></div></div>
+  </div>
+  <div class="fcol">
+   <div class="fi"><button class="q"><span class="w"><span class="num">5</span><h2>Come scegliere la lampada giusta</h2></span><span class="ic"><svg width="12" height="12" viewBox="0 0 12 12" stroke="#171210" stroke-width=".8"><path d="M6 0v12M0 6h12"/></svg></span></button><div class="a"><p class="at">Parti dalla stanza: sopra un tavolo conviene una sospensione, in un corridoio un'applique, per una parete da valorizzare un binario con faretti orientabili. Se hai dubbi, scrivici o passa in showroom: ti consigliamo senza impegno.</p></div></div>
+   <div class="fi"><button class="q"><span class="w"><span class="num">6</span><h2>Recensioni ed esperienze dei clienti</h2></span><span class="ic"><svg width="12" height="12" viewBox="0 0 12 12" stroke="#171210" stroke-width=".8"><path d="M6 0v12M0 6h12"/></svg></span></button><div class="a"><p class="at">I nostri sei best seller raccolgono 265 recensioni, con una media di 4,9 su 5. «Ottimo prodotto! Consegna veloce, arrivato dopo 28h» — un cliente su Riga.</p></div></div>
+   <div class="fi"><button class="q"><span class="w"><span class="num">7</span><h2>Showroom, orari e consulenza</h2></span><span class="ic"><svg width="12" height="12" viewBox="0 0 12 12" stroke="#171210" stroke-width=".8"><path d="M6 0v12M0 6h12"/></svg></span></button><div class="a"><p class="at">Via E. Mattei, 22 · 30020 Gaggio di Marcon (VE), a 10 minuti dall'aeroporto di Venezia. Lunedì 15:30 – 19:30; martedì – sabato 8:30 – 12:30 · 15:30 – 19:30; domenica e festivi chiuso. Ingresso libero, anche solo per una consulenza.</p></div></div>
+  </div>
+ </div>
+</div></section>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="ft-sec"><div class="container">
+ <div class="fgroups">
+  <div><p>Azienda</p><a href="https://guerralampadari.it/pages/guerra-lampadari-presentazione">Chi siamo</a><a href="https://guerralampadari.it/blogs/news">Journal</a><a href="https://guerralampadari.it/pages/contact">Contatti</a></div>
+  <div><p>Assistenza</p><a href="https://guerralampadari.it/pages/policy-di-reso">Resi</a><a href="https://guerralampadari.it/pages/pagamenti">Pagamenti</a><a href="https://guerralampadari.it/pages/policy">Policy</a></div>
+  <div><p>Legale</p><a href="https://guerralampadari.it/pages/privacy">Privacy</a><a href="https://guerralampadari.it/pages/condizioni-duso">Condizioni d'uso</a></div>
+  <div><p>Showroom</p><a href="https://guerralampadari.it/pages/contact">Via E. Mattei, 22</a><a href="https://guerralampadari.it/pages/contact">30020 Gaggio di Marcon (VE)</a></div>
+  <div><p>Orari</p><a>Lun 15:30 – 19:30</a><a>Mar – Sab 8:30 – 12:30</a><a>e 15:30 – 19:30</a><a>Dom e festivi chiuso</a></div>
+  <div><p>Promo</p><a href="https://guerralampadari.it/pages/promo">Promozioni</a><a href="https://guerralampadari.it/collections/best-seller">Best seller</a></div>
+ </div>
+ <div class="facc" id="facc">
+  <div class="it"><button><span>Ambienti</span><svg width="12" height="12" viewBox="0 0 12 12" stroke="#FDF8F6" stroke-width=".8"><path d="M6 0v12M0 6h12"/></svg></button><div class="l"><a href="https://guerralampadari.it/collections/soggiorno">Soggiorno</a><a href="https://guerralampadari.it/collections/lampadari-cucina">Cucina</a><a href="https://guerralampadari.it/collections/lampadario-camera-da-letto">Camera da letto</a><a href="https://guerralampadari.it/collections/tavolo-da-pranzo">Tavolo da pranzo</a><a href="https://guerralampadari.it/collections/corridoio">Corridoio</a></div></div>
+  <div class="it"><button><span>Lampade</span><svg width="12" height="12" viewBox="0 0 12 12" stroke="#FDF8F6" stroke-width=".8"><path d="M6 0v12M0 6h12"/></svg></button><div class="l"><a href="https://guerralampadari.it/collections/lampade-a-sospensione">Sospensioni</a><a href="https://guerralampadari.it/collections/lampade-da-parete">Applique</a><a href="https://guerralampadari.it/collections/lampade-a-soffitto">Soffitto</a><a href="https://guerralampadari.it/collections/binari-e-sistemi">Binari e sistemi</a><a href="https://guerralampadari.it/collections/tutte-le-lampade-da-esterno">Esterni</a></div></div>
+ </div>
+ <div class="fbot">
+  <small>© 2026, Guerra Lampadari</small>
+  <div class="fpay">Pagamenti: PayPal · Apple Pay · Google Pay · Satispay · Scalapay · Shop Pay · Visa · Mastercard</div>
+  <img class="flogo" src="https://guerralampadari.it/cdn/shop/files/logo_guerra.png?v=1715360779&width=1200" alt="Guerra Lampadari">
+ </div>
+</div></footer>
+<a class="chat" href="https://guerralampadari.it/pages/contact" aria-label="Scrivici"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#FDF8F6" stroke-width="1.4" stroke-linejoin="round"><path d="M10 3.5c-3.9 0-7 2.6-7 5.8 0 1.5.7 2.9 1.9 3.9L4.2 17l3.4-1.4c.8.2 1.5.3 2.4.3 3.9 0 7-2.6 7-5.8S13.900 3.500 10 3.500z"/></svg></a>
+
+<script>
+(function(){
+ // scroll reveal (Neona: fade-up-reveal on text blocks)
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.2});
+ document.querySelectorAll('.rv').forEach(function(e){io.observe(e)});
+ // usp carousel
+ var tp=document.getElementById('uTop'),bt=document.getElementById('uBot'),br=document.getElementById('uBar'),i=0,n=4;
+ function go(k){i=(k+n)%n;var t='translateX(-'+(i*100)+'%)';tp.style.transform=t;bt.style.transform=t;br.style.transform='translateX('+(i*100)+'%)'}
+ setInterval(function(){go(i+1)},4200);
+ // tabs
+ var tabs=document.querySelectorAll('#tabs li'),pw=document.querySelectorAll('.pw');
+ tabs.forEach(function(t){t.addEventListener('click',function(){tabs.forEach(function(x){x.classList.remove('on')});t.classList.add('on');pw.forEach(function(p){p.classList.toggle('on',p.getAttribute('data-p')===t.getAttribute('data-t'))})})});
+ // faq
+ document.querySelectorAll('.fi .q').forEach(function(q){q.addEventListener('click',function(){var f=q.parentNode,a=f.querySelector('.a'),o=f.classList.toggle('open');a.style.maxHeight=o?a.scrollHeight+'px':'0'})});
+ // footer accordion
+ document.querySelectorAll('#facc .it button').forEach(function(b){b.addEventListener('click',function(){var it=b.parentNode,l=it.querySelector('.l'),o=it.classList.toggle('open');l.style.maxHeight=o?l.scrollHeight+'px':'0'})});
+ // drawer
+ var d=document.getElementById('drawer');
+ document.getElementById('burger').addEventListener('click',function(){d.classList.add('open')});
+ document.getElementById('dx').addEventListener('click',function(){d.classList.remove('open')});
+ document.getElementById('dov').addEventListener('click',function(){d.classList.remove('open')});
+ document.querySelector('[data-scroll=faq]').addEventListener('click',function(e){e.preventDefault();document.getElementById('faq').scrollIntoView({behavior:'smooth'})});
+})();
+</script>
+</body>
+</html>
