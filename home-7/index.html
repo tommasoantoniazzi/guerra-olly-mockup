@@ -212,7 +212,7 @@ header{position:relative;border-bottom:1px solid var(--line);background:#fff;z-i
 <style>
 #lookbook{padding-bottom:96px}
 .lb{position:relative;height:760px;overflow:hidden}
-.lb>img{position:absolute;inset:0}
+.lb>img{position:absolute;inset:0;object-position:50% 0}
 .hs{position:absolute;transform:translate(-50%,-50%);z-index:3}
 .hs>button{width:34px;height:34px;border-radius:50%;border:2px solid #fff;background:rgba(255,255,255,.35);cursor:pointer;display:block;transition:background .2s,transform .2s;padding:0}
 .hs>button:hover,.hs.on>button{background:#fff;transform:scale(1.12)}
@@ -220,15 +220,15 @@ header{position:relative;border-bottom:1px solid var(--line);background:#fff;z-i
 .hs.on .tag{display:block}
 .tag b{display:block;font-weight:500;font-size:17px;margin-bottom:4px}
 @media (hover:hover){.hs:hover .tag{display:block}}
-@media (max-width:760px){.lb{height:520px}}
+@media (max-width:760px){.lb{height:520px}.lb .hs:nth-of-type(1){left:33%!important;top:24%!important}.lb .hs:nth-of-type(2){left:46%!important;top:41%!important}.lb .hs:nth-of-type(3){left:66%!important;top:34%!important}}
 </style>
 <section id="lookbook" class="wrap">
   <div class="sec-h"><h2>La stanza, punto per punto</h2></div>
   <div class="lb">
     <img loading="lazy" src="https://guerralampadari.it/cdn/shop/files/LSP6608-crop.jpg" alt="Soggiorno con sospensioni in vetro soffiato">
-    <div class="hs" style="left:30%;top:34%"><button aria-label="Angel"></button><div class="tag"><b>Angel</b><a class="lnk" href="#amati">Scopri</a></div></div>
-    <div class="hs" style="left:52%;top:46%"><button aria-label="Angel"></button><div class="tag"><b>Angel</b><a class="lnk" href="#amati">Scopri</a></div></div>
-    <div class="hs" style="left:72%;top:36%"><button aria-label="Angel"></button><div class="tag"><b>Angel</b><a class="lnk" href="#amati">Scopri</a></div></div>
+    <div class="hs" style="left:40%;top:51%"><button aria-label="Angel"></button><div class="tag"><b>Angel</b><a class="lnk" href="#amati">Scopri</a></div></div>
+    <div class="hs" style="left:51%;top:69%"><button aria-label="Angel"></button><div class="tag"><b>Angel</b><a class="lnk" href="#amati">Scopri</a></div></div>
+    <div class="hs" style="left:58%;top:47%"><button aria-label="Angel"></button><div class="tag"><b>Angel</b><a class="lnk" href="#amati">Scopri</a></div></div>
   </div>
 </section>
 
